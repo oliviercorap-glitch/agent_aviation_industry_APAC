@@ -2,56 +2,56 @@
 SIGNAL_ID: 1
 IMPACT: WATCH
 HEADLINE: US tariff blitz pushes Asian states to accelerate Washington trade deals
-READING: A fresh round of US tariffs is pressuring Asian governments to fast-track bilateral trade agreements with Washington, with proposed duties of up to 15 percent on Taiwanese goods under discussion. For GSE, tariff outcomes directly affect the landed cost of APAC-built equipment into the US and the cost of US-origin components (engines, hydraulics, electronics) flowing into APAC assembly.
-BUSINESS_IMPACT: TLD sources significant componentry and competes with Taiwanese and other Asian machinery exporters; a 15 percent tariff band would compress margins on any US-bound APAC production and raise input costs on US-sourced parts. Conversely, favourable bilateral deals could open pricing headroom versus Chinese competitors facing steeper US duties.
-ACTION: Have procurement and trade-compliance model a 10-15 percent tariff scenario on cross-border component flows within two weeks, and map which TLD APAC production sites gain or lose relative cost advantage.
+READING: A fresh round of US tariffs is forcing Asian governments — including Taiwan, and by extension South Korea, Japan, Vietnam, Thailand and Indonesia — to fast-track bilateral trade negotiations with Washington. For GSE manufacturers, tariff outcomes determine landed cost of APAC-built equipment into the US and, by reciprocity, the pricing room Chinese and Taiwanese competitors have in third markets.
+BUSINESS_IMPACT: TLD's APAC plants and supply chain face potential cost shifts on steel, aluminium and component imports if tariff schedules change; conversely, preferential terms could open US-bound export advantages for TLD's non-Chinese APAC production. Competitors Guangtai and CIMC Tianda face higher US market barriers, potentially redirecting their export push toward Southeast Asia and Oceania — TLD's core territory.
+ACTION: Task trade-compliance and pricing teams to model tariff scenarios for TLD's APAC manufacturing footprint within two weeks, and monitor whether Chinese GSE exporters accelerate Southeast Asia/Oceania pricing aggression as a hedge.
 SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868454
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 2
-IMPACT: INFO
-HEADLINE: Taiwanese machinery exporters judge 15 percent US tariff impact as limited
-READING: Taiwanese machinery firms expect proposed US tariffs of up to 15 percent to have only a limited effect on their business, suggesting pricing power and order books remain resilient. This signals that APAC industrial exporters are absorbing tariff friction rather than retreating, keeping regional supply chains and component availability stable.
-BUSINESS_IMPACT: Stable Taiwanese machinery output supports continued availability of hydraulic, electrical and control components used in GSE build, limiting near-term input cost inflation. It also implies Asian capital-goods exporters will keep competing aggressively on price in third markets where TLD sells.
-ACTION: No immediate action; fold this resilience assumption into the Q1 2027 component-cost forecast and revisit if tariff rates exceed 15 percent.
+IMPACT: WATCH
+HEADLINE: Proposed 15% US tariffs seen as limited hit to Taiwanese machinery
+READING: Taiwanese machinery exporters expect only a limited impact from proposed US tariffs of up to 15%, suggesting the sector has already priced in and diversified away from US dependence. This signals continued cost-competitiveness of Taiwan's industrial supply base, which feeds GSE component and sub-assembly sourcing.
+BUSINESS_IMPACT: Stable Taiwanese component pricing supports TLD's bill-of-materials stability for electric and diesel GSE built or sourced in the region. However, a resilient Taiwanese machinery sector also means stronger local competition in ground support and airport equipment tenders across Taiwan and Southeast Asia.
+ACTION: Keep Taiwan component suppliers on the approved vendor list and benchmark their pricing quarterly; no immediate action beyond routine sourcing review.
 SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/11/28/2003868513
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 3
-IMPACT: WATCH
-HEADLINE: AI-driven semiconductor capacity ramp tightens electronics supply for GSE
-READING: WinWay is continuing an aggressive capacity ramp-up on the back of AI adoption, with key clients projecting strong demand into 2027. Sustained semiconductor and electronics demand keeps pressure on component lead times and pricing for the control systems, telematics and battery-management electronics embedded in electric GSE.
-BUSINESS_IMPACT: Electric GSE margins and delivery schedules are exposed to semiconductor allocation and price escalation; prolonged tightness could delay electrification retrofit programmes at APAC airports and handlers. TLD should expect firmer electronics pricing in 2027 quotations.
-ACTION: Lock in 2027 electronics and controller supply with frame agreements or buffer inventory within 30 days, and add a semiconductor escalation clause to new GSE quotations.
-SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868450
+IMPACT: INFO
+HEADLINE: CASwell signs NT$900m five-year US contract on AI networking demand
+READING: Taiwanese networking firm CASwell secured a five-year, roughly NT$900 million US contract and targets double-digit revenue growth on AI infrastructure demand. This is a semiconductor/edge-computing signal rather than a GSE one, but it reinforces Taiwan's role as a critical supplier of control electronics and telematics components used in connected airport equipment.
+BUSINESS_IMPACT: Sustained AI-driven demand for Taiwanese electronics could tighten availability and raise prices for embedded controllers, telematics units and battery-management electronics used in TLD's electric GSE. No direct volume impact on GSE demand.
+ACTION: Monitor semiconductor and embedded-electronics lead times quarterly; no immediate commercial action.
+SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/11/28/2003868512
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 4
 IMPACT: INFO
-HEADLINE: CASwell signs NT$900m five-year US contract, targets double-digit growth
-READING: Taiwanese networking firm CASwell secured a five-year contract worth roughly NT$900 million with a US customer and is targeting double-digit revenue growth. The deal is outside GSE but confirms that Taiwanese industrial electronics suppliers are winning long-duration US contracts, reinforcing regional component supply depth.
-BUSINESS_IMPACT: No direct GSE volume effect; relevant only as evidence of Taiwanese electronics suppliers prioritising long-term US contracts, which could tighten allocation of networking and embedded modules used in GSE telematics. Monitor for any spillover into component lead times.
-ACTION: No action required; retain as background context for the component-supply watch list.
-SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/11/28/2003868512
+HEADLINE: WinWay ramps capacity as AI clients project aggressive demand
+READING: WinWay continues capacity expansion, citing AI adoption as irreversible and aggressive client demand forecasts. This is a semiconductor test-interface story with only indirect relevance, but it confirms the broader electronics supply chain in Taiwan is running hot, which affects component pricing and lead times for GSE electronics.
+BUSINESS_IMPACT: Marginal — potential upward pressure on electronics sub-component costs in TLD's electric GSE platforms. No direct effect on airport equipment demand or competitor positioning.
+ACTION: No action required; retain as background context for procurement risk monitoring.
+SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868450
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 5
 IMPACT: WATCH
-HEADLINE: Cathay Pacific coverage flagged but article content inaccessible
-READING: The Cathay Pacific topic feed returned no retrievable content, so no specific fleet, traffic or procurement development can be confirmed. Cathay remains a material Hong Kong hub account for GSE, and any fleet or cargo expansion would translate directly into tractor, loader and ground-power demand at HKG.
-BUSINESS_IMPACT: Unverified; if Cathay announces fleet growth or cargo expansion, expect incremental GSE requirements at Hong Kong International Airport and knock-on demand from Swire and HAECO-linked ground operations. No margin or volume impact can be quantified from this signal.
-ACTION: Re-check the Cathay Pacific feed and HKG traffic data within 48 hours before drawing any procurement conclusion.
+HEADLINE: Cathay Pacific news feed inaccessible — no verifiable signal extracted
+READING: The SCMP Cathay Pacific topic page returned only a JavaScript/cookie gate with no retrievable article content. Cathay is a major Hong Kong hub carrier whose fleet and traffic trajectory directly drives GSE demand at HKG, so the feed is worth monitoring but no signal can be substantiated from this source today.
+BUSINESS_IMPACT: Cathay fleet renewal and HKG traffic recovery remain a key demand driver for tractors, loaders and electric GSE at one of APAC's largest hubs; inability to read the feed creates a blind spot rather than a market change.
+ACTION: Re-source Cathay Pacific and HKG traffic data from primary channels (Cathay IR releases, HKAA traffic statistics) within the week to close the information gap.
 SOURCE_URL: https://www.scmp.com/topics/cathay-pacific
 ===SIGNAL_END===
 
 ===SUMMARY_START===
-EXECUTIVE_SUMMARY: This week's APAC ex-China feed is dominated by trade and component-supply signals rather than direct GSE demand news. A fresh US tariff push is forcing Asian governments into accelerated bilateral deals, with a 15 percent band on Taiwanese goods under discussion, while Taiwanese machinery exporters judge the impact limited. In parallel, AI-driven semiconductor capacity ramps at WinWay and long-duration US contracts at CASwell point to continued tightness in the electronics that underpin electric GSE. No competitor GSE manufacturer was named in any article this week, so there is no direct competitive threat to respond to. The priority is defensive: protect electric GSE margins against component and tariff cost escalation while re-verifying the Cathay Pacific/Hong Kong demand picture.
-WATCH_1: Final US tariff rate on Taiwanese machinery and whether it exceeds the 15 percent threshold.
-WATCH_2: Semiconductor and controller lead times and pricing for electric GSE build in Q1 2027.
-WATCH_3: Cathay Pacific fleet, cargo and Hong Kong hub capacity announcements.
-MAIN_RISK: Simultaneous tariff and electronics cost escalation compressing margins on electric GSE sold into APAC and US-linked channels, with limited ability to pass through price in competitive tenders.
+EXECUTIVE_SUMMARY: This week's APAC (ex-Mainland China) feed is dominated by trade-policy and electronics-supply-chain signals from Taiwan rather than direct GSE news. A fresh US tariff blitz is pushing Asian governments to accelerate bilateral trade deals, while Taiwanese machinery exporters judge proposed 15% US tariffs as a limited hit — together these shape the competitive cost position of APAC-built GSE and the export behavior of Chinese competitors like Guangtai and CIMC Tianda. Taiwanese electronics firms (CASwell, WinWay) report strong AI-driven demand, a mild input-cost and lead-time watch item for electric GSE electronics. No competitor contract wins, tenders or ground-handler M&A surfaced, and the Cathay Pacific feed was inaccessible, leaving a Hong Kong demand blind spot. Priority this week is tariff scenario modeling and closing the HKG information gap.
+WATCH_1: Whether Chinese GSE exporters (Guangtai, CIMC Tianda) redirect pricing aggression toward Southeast Asia and Oceania as US tariff barriers rise.
+WATCH_2: Final US tariff schedule on Taiwanese and Southeast Asian machinery, and any reciprocal APAC trade-deal terms affecting GSE landed costs.
+WATCH_3: Cathay Pacific fleet and HKG traffic data from primary sources, plus any HKG ground-handler equipment tenders.
+MAIN_RISK: Rising US tariff barriers could push Chinese GSE manufacturers to dump competitively priced equipment into TLD's core Southeast Asian and Oceania markets, compressing margins on tenders.
 ===SUMMARY_END===

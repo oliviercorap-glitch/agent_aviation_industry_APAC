@@ -20213,3 +20213,90 @@ https://www.aeror — matched: ['VietJet Air']
 2026-11-28 15:08:47,054 [INFO] Parsed: 5 signals, summary=yes
 2026-11-28 15:08:47,059 [INFO] Report saved: /home/runner/work/agent_aviation_industry_APAC/agent_aviation_industry_APAC/reports/gse_veille_report_2026-11-28.html (and reports/latest.html)
 2026-11-28 15:08:47,059 [INFO] Done.
+2026-11-29 15:09:23,606 [INFO] ============================================================
+2026-11-29 15:09:23,607 [INFO] Starting GSE Intelligence Agent v3.7
+2026-11-29 15:09:23,607 [INFO] ============================================================
+2026-11-29 15:09:23,607 [INFO] Collecting from: Ground Handling International
+2026-11-29 15:09:24,345 [INFO]   Scraped Ground Handling International: 9 articles
+2026-11-29 15:09:25,846 [INFO] Collecting from: Aviation Week MRO
+2026-11-29 15:09:26,250 [WARNING] Attempt 1/3 failed for https://aviationweek.com/mro/ground-operations: 404 Client Error: Not Found for url: https://aviationweek.com/mro/ground-operations
+2026-11-29 15:09:27,625 [WARNING] Attempt 2/3 failed for https://aviationweek.com/mro/ground-operations: 404 Client Error: Not Found for url: https://aviationweek.com/mro/ground-operations
+2026-11-29 15:09:30,073 [WARNING] Attempt 3/3 failed for https://aviationweek.com/mro/ground-operations: 404 Client Error: Not Found for url: https://aviationweek.com/mro/ground-operations
+2026-11-29 15:09:35,574 [INFO] Collecting from: Air Transport World
+2026-11-29 15:09:36,205 [INFO]   Scraped Air Transport World: 20 articles
+2026-11-29 15:09:37,707 [INFO] Collecting from: CAPA — Centre for Aviation
+2026-11-29 15:09:38,052 [INFO]   Scraped CAPA — Centre for Aviation: 20 articles
+2026-11-29 15:09:39,553 [INFO] Collecting from: Nikkei Asia — Business
+2026-11-29 15:09:39,921 [INFO]   Scraped Nikkei Asia — Business: 20 articles
+2026-11-29 15:09:41,423 [INFO] Collecting from: The Korea Herald — Business
+2026-11-29 15:09:43,445 [INFO]   Scraped The Korea Herald — Business: 20 articles
+2026-11-29 15:09:44,946 [INFO] Collecting from: VnExpress International
+2026-11-29 15:09:46,074 [INFO]   Scraped VnExpress International: 20 articles
+2026-11-29 15:09:47,575 [INFO] Collecting from: Bangkok Post — Business
+2026-11-29 15:09:47,992 [INFO]   Scraped Bangkok Post — Business: 20 articles
+2026-11-29 15:09:49,493 [INFO] Collecting from: The Jakarta Post — Business
+2026-11-29 15:09:49,956 [INFO]   Scraped The Jakarta Post — Business: 20 articles
+2026-11-29 15:09:51,457 [INFO] Collecting from: Inquirer Business (Philippines)
+2026-11-29 15:09:51,529 [WARNING] Attempt 1/3 failed for https://business.inquirer.net/: 403 Client Error: Forbidden for url: https://business.inquirer.net/
+2026-11-29 15:09:52,572 [WARNING] Attempt 2/3 failed for https://business.inquirer.net/: 403 Client Error: Forbidden for url: https://business.inquirer.net/
+2026-11-29 15:09:54,609 [WARNING] Attempt 3/3 failed for https://business.inquirer.net/: 403 Client Error: Forbidden for url: https://business.inquirer.net/
+2026-11-29 15:10:00,110 [INFO] Collecting from: Taipei Times — Business
+2026-11-29 15:10:00,567 [INFO]   Scraped Taipei Times — Business: 20 articles
+2026-11-29 15:10:02,068 [INFO] Collecting from: South China Morning Post — Transport (HK)
+2026-11-29 15:10:02,764 [INFO]   Scraped South China Morning Post — Transport (HK): 20 articles
+2026-11-29 15:10:04,265 [INFO] Collecting from: Channel News Asia — Business
+2026-11-29 15:10:04,536 [INFO]   Scraped Channel News Asia — Business: 20 articles
+2026-11-29 15:10:06,037 [INFO] Collecting from: Australian Aviation
+2026-11-29 15:10:07,261 [WARNING] Attempt 1/3 failed for https://australianaviation.com.au/category/news/: 404 Client Error: Not Found for url: https://australianaviation.com.au/category/news/
+2026-11-29 15:10:09,349 [WARNING] Attempt 2/3 failed for https://australianaviation.com.au/category/news/: 404 Client Error: Not Found for url: https://australianaviation.com.au/category/news/
+2026-11-29 15:10:11,844 [WARNING] Attempt 3/3 failed for https://australianaviation.com.au/category/news/: 404 Client Error: Not Found for url: https://australianaviation.com.au/category/news/
+2026-11-29 15:10:17,345 [INFO] Collecting from: RNZ Pacific
+2026-11-29 15:10:17,782 [INFO]   Scraped RNZ Pacific: 20 articles
+2026-11-29 15:10:19,283 [INFO] Total raw articles collected: 229
+2026-11-29 15:10:19,284 [INFO] Title-based dedup: dropped 25 near-duplicate article(s) from mirror sources
+2026-11-29 15:10:19,596 [WARNING] Tavily search failed for 'Weihai Guangtai GSE Southeast Asia contr': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:20,395 [WARNING] Tavily search failed for 'CIMC Tianda ground support equipment exp': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:21,380 [WARNING] Tavily search failed for 'Chinese GSE manufacturer Asia Pacific te': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:22,193 [WARNING] Tavily search failed for 'Japan airport ground handling GSE tender': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:22,949 [WARNING] Tavily search failed for 'ANA JAL fleet ground support equipment 2': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:23,710 [WARNING] Tavily search failed for 'South Korea airport ground support equip': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:24,514 [WARNING] Tavily search failed for 'Korean Air Asiana fleet GSE 2026': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:25,249 [WARNING] Tavily search failed for 'Indonesia airport ground handling equipm': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:26,032 [WARNING] Tavily search failed for 'Garuda Indonesia Lion Air fleet expansio': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:26,853 [WARNING] Tavily search failed for 'Thailand airport ground support equipmen': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:27,593 [WARNING] Tavily search failed for 'Thai Airways Bangkok Airways fleet GSE 2': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:28,338 [WARNING] Tavily search failed for 'Vietnam airport ground handling equipmen': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:29,070 [WARNING] Tavily search failed for 'Vietnam Airlines VietJet fleet expansion': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:29,880 [WARNING] Tavily search failed for 'Philippines airport ground support equip': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:30,634 [WARNING] Tavily search failed for 'Cebu Pacific Philippine Airlines fleet G': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:31,366 [WARNING] Tavily search failed for 'Hong Kong airport ground handling equipm': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:32,123 [WARNING] Tavily search failed for 'Cathay Pacific ground support fleet 2026': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:32,914 [WARNING] Tavily search failed for 'Taiwan airport ground support equipment ': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:33,670 [WARNING] Tavily search failed for 'EVA Air China Airlines Taiwan fleet GSE ': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:34,466 [WARNING] Tavily search failed for 'Bangladesh Sri Lanka Pakistan airport gr': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:35,297 [WARNING] Tavily search failed for 'Nepal Bhutan airport infrastructure grou': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:36,050 [WARNING] Tavily search failed for 'Malaysia Singapore airport ground suppor': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:36,788 [WARNING] Tavily search failed for 'Myanmar Cambodia Laos airport infrastruc': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:37,610 [WARNING] Tavily search failed for 'Australia airport ground support equipme': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:38,368 [WARNING] Tavily search failed for 'New Zealand Pacific islands airport grou': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:39,098 [WARNING] Tavily search failed for 'Asia Pacific ground handler M&A Swisspor': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:39,946 [WARNING] Tavily search failed for 'Asia Pacific electric GSE diesel ban air': 433 Client Error:  for url: https://api.tavily.com/search
+2026-11-29 15:10:40,446 [INFO] Tavily total: 0 articles found
+2026-11-29 15:10:40,447 [INFO] Competitor brief: skipping (runs Mondays only)
+2026-11-29 15:10:40,451 [INFO]   KEPT [Taipei Times — Business] CASwell targets revenue growth2026-11-28DOUBLE DIGITS:The firm this mo — matched: ['revenue']
+2026-11-29 15:10:40,451 [INFO]   KEPT [Taipei Times — Business] Machinery firms see limited tariff hit2026-11-28Proposed US tariffs of — matched: ['tariff']
+2026-11-29 15:10:40,451 [INFO]   KEPT [Taipei Times — Business] WinWay capacity ramp-up continues2026-11-27ROSY PROSPECTS:AI adoption  — matched: ['ramp']
+2026-11-29 15:10:40,452 [INFO]   KEPT [Taipei Times — Business] Fresh tariffs blitz pushes Asian nations to speed up trade deals with  — matched: ['tariff']
+2026-11-29 15:10:40,452 [INFO]   KEPT [South China Morning Post — Transport (HK)] Cathay Pacific — matched: ['Cathay Pacific']
+2026-11-29 15:10:40,454 [INFO] Relevant articles after filtering: 5
+2026-11-29 15:10:40,454 [INFO] After prioritization: 0 Tavily, 0 competitor, 5 scraped
+2026-11-29 15:10:40,454 [INFO] Enriching up to 20 articles with body excerpts...
+2026-11-29 15:10:44,061 [INFO] Enrichment complete.
+2026-11-29 15:10:44,062 [INFO] Balanced batch: 5 scraped, 0 Tavily/competitor (of 5 total relevant articles)
+2026-11-29 15:10:44,095 [INFO] Sending 5 articles to DeepSeek...
+2026-11-29 15:10:44,529 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 15:10:55,879 [INFO] DeepSeek response: 6597 chars, finish_reason=stop
+2026-11-29 15:10:55,880 [INFO] Raw DeepSeek output saved to reports/debug_raw.txt
+2026-11-29 15:10:55,881 [INFO] Parsed: 5 signals, summary=yes
+2026-11-29 15:10:55,888 [INFO] Report saved: /home/runner/work/agent_aviation_industry_APAC/agent_aviation_industry_APAC/reports/gse_veille_report_2026-11-29.html (and reports/latest.html)
+2026-11-29 15:10:55,888 [INFO] Done.
