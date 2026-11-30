@@ -1,57 +1,57 @@
 ===SIGNAL_START===
 SIGNAL_ID: 1
-IMPACT: WATCH
-HEADLINE: US tariff blitz pushes Asian states to accelerate Washington trade deals
-READING: A fresh round of US tariffs is forcing Asian governments — including Taiwan, and by extension South Korea, Japan, Vietnam, Thailand and Indonesia — to fast-track bilateral trade negotiations with Washington. For GSE manufacturers, tariff outcomes determine landed cost of APAC-built equipment into the US and, by reciprocity, the pricing room Chinese and Taiwanese competitors have in third markets.
-BUSINESS_IMPACT: TLD's APAC plants and supply chain face potential cost shifts on steel, aluminium and component imports if tariff schedules change; conversely, preferential terms could open US-bound export advantages for TLD's non-Chinese APAC production. Competitors Guangtai and CIMC Tianda face higher US market barriers, potentially redirecting their export push toward Southeast Asia and Oceania — TLD's core territory.
-ACTION: Task trade-compliance and pricing teams to model tariff scenarios for TLD's APAC manufacturing footprint within two weeks, and monitor whether Chinese GSE exporters accelerate Southeast Asia/Oceania pricing aggression as a hedge.
-SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868454
+IMPACT: CRITICAL
+HEADLINE: Guangtai escalates APAC export push across TLD's full product range
+READING: Competitor intelligence flags Weihai Guangtai as the most aggressive Chinese GSE exporter, with a full line spanning passenger boarding bridges, ground power units, air start units, deicers, cargo loaders and airport special vehicles — a direct overlap with TLD's core portfolio. Guangtai's export momentum is concentrated in price-sensitive emerging APAC markets where TLD faces the sharpest margin pressure.
+BUSINESS_IMPACT: Guangtai can undercut TLD on price in Indonesia, Vietnam, Philippines and Thailand tenders, compressing margins on volume products (GPU, loaders, deicers) and risking loss of fleet-replacement contracts at ground handlers. Bridge and cargo-loader deals are the most exposed given Guangtai's full-line bundling.
+ACTION: Within 48 hours, task regional sales leads to map every live Guangtai tender in Indonesia, Vietnam, Philippines and Thailand and prepare value-based counter-proposals (TCO, electrification, service SLA) rather than price matching.
+SOURCE_URL: #competitor-brief
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 2
-IMPACT: WATCH
-HEADLINE: Proposed 15% US tariffs seen as limited hit to Taiwanese machinery
-READING: Taiwanese machinery exporters expect only a limited impact from proposed US tariffs of up to 15%, suggesting the sector has already priced in and diversified away from US dependence. This signals continued cost-competitiveness of Taiwan's industrial supply base, which feeds GSE component and sub-assembly sourcing.
-BUSINESS_IMPACT: Stable Taiwanese component pricing supports TLD's bill-of-materials stability for electric and diesel GSE built or sourced in the region. However, a resilient Taiwanese machinery sector also means stronger local competition in ground support and airport equipment tenders across Taiwan and Southeast Asia.
-ACTION: Keep Taiwan component suppliers on the approved vendor list and benchmark their pricing quarterly; no immediate action beyond routine sourcing review.
-SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/11/28/2003868513
+IMPACT: CRITICAL
+HEADLINE: CIMC Tianda leverages PBB dominance to attack TLD bridge and cargo lines
+READING: CIMC Tianda is identified as the most internationally established Chinese GSE player, with passenger boarding bridges as its strongest global product plus cargo handling systems and airport logistics equipment. Its PBB strength directly threatens TLD's bridge business, and its cargo systems overlap with TLD's cargo GSE lines.
+BUSINESS_IMPACT: Tianda's established international footprint and bridge-led bundling give it an edge in new terminal and airport expansion tenders across APAC, where PBB wins often pull through cargo and logistics equipment. TLD risks losing anchor positions at greenfield terminals in Indonesia, Vietnam, Philippines and India-adjacent secondary markets.
+ACTION: This week, review TLD's PBB and cargo pipeline against Tianda's known regional references and prepare differentiated bids emphasizing after-sales service, electrification and lifecycle cost for upcoming terminal tenders.
+SOURCE_URL: #competitor-brief
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 3
-IMPACT: INFO
-HEADLINE: CASwell signs NT$900m five-year US contract on AI networking demand
-READING: Taiwanese networking firm CASwell secured a five-year, roughly NT$900 million US contract and targets double-digit revenue growth on AI infrastructure demand. This is a semiconductor/edge-computing signal rather than a GSE one, but it reinforces Taiwan's role as a critical supplier of control electronics and telematics components used in connected airport equipment.
-BUSINESS_IMPACT: Sustained AI-driven demand for Taiwanese electronics could tighten availability and raise prices for embedded controllers, telematics units and battery-management electronics used in TLD's electric GSE. No direct volume impact on GSE demand.
-ACTION: Monitor semiconductor and embedded-electronics lead times quarterly; no immediate commercial action.
-SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/11/28/2003868512
+IMPACT: WATCH
+HEADLINE: US chip export tightening signals semiconductor cost and supply risk for GSE electronics
+READING: The US warns it will tighten high-end semiconductor export controls if chips reach China, escalating tech-trade friction across Asia. This affects semiconductor availability and pricing for GSE electronics, telematics and electrification components sourced through Asian supply chains.
+BUSINESS_IMPACT: TLD's electric GSE and connected equipment depend on semiconductors; tighter controls could raise component costs and extend lead times, pressuring margins on electrified product lines. Taiwan and South Korea supply-chain exposure makes APAC sourcing more volatile.
+ACTION: Monitor semiconductor procurement lead times and pricing monthly; consider dual-sourcing critical controllers and building buffer inventory for electric GSE lines.
+SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/12/01/2003868653
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 4
 IMPACT: INFO
-HEADLINE: WinWay ramps capacity as AI clients project aggressive demand
-READING: WinWay continues capacity expansion, citing AI adoption as irreversible and aggressive client demand forecasts. This is a semiconductor test-interface story with only indirect relevance, but it confirms the broader electronics supply chain in Taiwan is running hot, which affects component pricing and lead times for GSE electronics.
-BUSINESS_IMPACT: Marginal — potential upward pressure on electronics sub-component costs in TLD's electric GSE platforms. No direct effect on airport equipment demand or competitor positioning.
-ACTION: No action required; retain as background context for procurement risk monitoring.
-SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/11/27/2003868450
+HEADLINE: Taiwan chip test and AI demand strength underpins regional aviation cargo growth
+READING: CHPT is expanding on chip test demand with HPC-linked sales at 66% of revenue, and MediaTek is pushing custom AI chips with Google. Sustained semiconductor and AI investment in Taiwan supports air cargo volumes and freighter activity, a leading indicator for cargo GSE demand.
+BUSINESS_IMPACT: Strong Taiwan cargo activity supports demand for cargo loaders, transporters and dollies at Taoyuan and Kaohsiung, a niche where TLD competes with Guangtai and Tianda. This is a moderate, indirect demand tailwind rather than an immediate procurement trigger.
+ACTION: Track Taiwan air cargo tonnage and freighter schedules quarterly to time cargo GSE sales outreach to handlers at Taoyuan.
+SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/12/01/2003868648
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 5
-IMPACT: WATCH
-HEADLINE: Cathay Pacific news feed inaccessible — no verifiable signal extracted
-READING: The SCMP Cathay Pacific topic page returned only a JavaScript/cookie gate with no retrievable article content. Cathay is a major Hong Kong hub carrier whose fleet and traffic trajectory directly drives GSE demand at HKG, so the feed is worth monitoring but no signal can be substantiated from this source today.
-BUSINESS_IMPACT: Cathay fleet renewal and HKG traffic recovery remain a key demand driver for tractors, loaders and electric GSE at one of APAC's largest hubs; inability to read the feed creates a blind spot rather than a market change.
-ACTION: Re-source Cathay Pacific and HKG traffic data from primary channels (Cathay IR releases, HKAA traffic statistics) within the week to close the information gap.
+IMPACT: INFO
+HEADLINE: Cathay Pacific coverage unavailable; no actionable GSE signal extracted
+READING: The SCMP Cathay Pacific topic page returned only a JavaScript/cookie gate with no retrievable content. No fleet, financial or ground-handling detail could be assessed for GSE demand implications.
+BUSINESS_IMPACT: No direct commercial consequence; Cathay and the Hong Kong hub remain a key GSE market to monitor for fleet and handler developments.
+ACTION: Re-check the Cathay Pacific source directly next cycle for fleet orders, financial results or Hong Kong ground-handling news.
 SOURCE_URL: https://www.scmp.com/topics/cathay-pacific
 ===SIGNAL_END===
 
 ===SUMMARY_START===
-EXECUTIVE_SUMMARY: This week's APAC (ex-Mainland China) feed is dominated by trade-policy and electronics-supply-chain signals from Taiwan rather than direct GSE news. A fresh US tariff blitz is pushing Asian governments to accelerate bilateral trade deals, while Taiwanese machinery exporters judge proposed 15% US tariffs as a limited hit — together these shape the competitive cost position of APAC-built GSE and the export behavior of Chinese competitors like Guangtai and CIMC Tianda. Taiwanese electronics firms (CASwell, WinWay) report strong AI-driven demand, a mild input-cost and lead-time watch item for electric GSE electronics. No competitor contract wins, tenders or ground-handler M&A surfaced, and the Cathay Pacific feed was inaccessible, leaving a Hong Kong demand blind spot. Priority this week is tariff scenario modeling and closing the HKG information gap.
-WATCH_1: Whether Chinese GSE exporters (Guangtai, CIMC Tianda) redirect pricing aggression toward Southeast Asia and Oceania as US tariff barriers rise.
-WATCH_2: Final US tariff schedule on Taiwanese and Southeast Asian machinery, and any reciprocal APAC trade-deal terms affecting GSE landed costs.
-WATCH_3: Cathay Pacific fleet and HKG traffic data from primary sources, plus any HKG ground-handler equipment tenders.
-MAIN_RISK: Rising US tariff barriers could push Chinese GSE manufacturers to dump competitively priced equipment into TLD's core Southeast Asian and Oceania markets, compressing margins on tenders.
+EXECUTIVE_SUMMARY: This week's signals are dominated by competitive threat: both Weihai Guangtai and CIMC Tianda are flagged as high-threat Chinese GSE exporters aggressively targeting APAC markets across TLD's full product range, with Tianda's PBB strength and Guangtai's price-led full-line bundling the sharpest risks. On the demand side, Taiwan's semiconductor and AI investment strength supports regional air cargo activity, a modest tailwind for cargo GSE. US chip export tightening adds supply-chain and component-cost risk to TLD's electrified product lines. The Cathay Pacific source was inaccessible and yielded no actionable signal. Priority is defensive: map live Chinese tenders and sharpen value-based differentiation on bridges, cargo and electric GSE.
+WATCH_1: Live Guangtai and Tianda tender activity in Indonesia, Vietnam, Philippines and Thailand.
+WATCH_2: Semiconductor lead times and pricing for GSE electronics and electric drivetrains.
+WATCH_3: Taiwan air cargo tonnage and Taoyuan handler procurement signals.
+MAIN_RISK: Aggressive price-led Chinese GSE exports from Guangtai and Tianda eroding TLD's margins and tender win rates across emerging APAC markets.
 ===SUMMARY_END===
