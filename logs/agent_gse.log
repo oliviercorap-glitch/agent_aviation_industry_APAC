@@ -20391,3 +20391,201 @@ https://www.aeror — matched: ['VietJet Air']
 2026-11-30 18:31:03,849 [INFO] Parsed: 5 signals, summary=yes
 2026-11-30 18:31:03,907 [INFO] Report saved: /home/runner/work/agent_aviation_industry_APAC/agent_aviation_industry_APAC/reports/gse_veille_report_2026-11-30.html (and reports/latest.html)
 2026-11-30 18:31:03,907 [INFO] Done.
+2026-12-02 01:21:22,814 [INFO] ============================================================
+2026-12-02 01:21:22,814 [INFO] Starting GSE Intelligence Agent v3.7
+2026-12-02 01:21:22,814 [INFO] ============================================================
+2026-12-02 01:21:22,815 [INFO] Collecting from: Ground Handling International
+2026-12-02 01:21:23,485 [INFO]   Scraped Ground Handling International: 9 articles
+2026-12-02 01:21:24,987 [INFO] Collecting from: Aviation Week MRO
+2026-12-02 01:21:25,663 [WARNING] Attempt 1/3 failed for https://aviationweek.com/mro/ground-operations: 404 Client Error: Not Found for url: https://aviationweek.com/mro/ground-operations
+2026-12-02 01:21:26,910 [WARNING] Attempt 2/3 failed for https://aviationweek.com/mro/ground-operations: 404 Client Error: Not Found for url: https://aviationweek.com/mro/ground-operations
+2026-12-02 01:21:29,170 [WARNING] Attempt 3/3 failed for https://aviationweek.com/mro/ground-operations: 404 Client Error: Not Found for url: https://aviationweek.com/mro/ground-operations
+2026-12-02 01:21:34,671 [INFO] Collecting from: Air Transport World
+2026-12-02 01:21:36,014 [INFO]   Scraped Air Transport World: 20 articles
+2026-12-02 01:21:37,516 [INFO] Collecting from: CAPA — Centre for Aviation
+2026-12-02 01:21:37,762 [INFO]   Scraped CAPA — Centre for Aviation: 20 articles
+2026-12-02 01:21:39,263 [INFO] Collecting from: Nikkei Asia — Business
+2026-12-02 01:21:39,885 [INFO]   Scraped Nikkei Asia — Business: 20 articles
+2026-12-02 01:21:41,387 [INFO] Collecting from: The Korea Herald — Business
+2026-12-02 01:21:43,034 [INFO]   Scraped The Korea Herald — Business: 20 articles
+2026-12-02 01:21:44,535 [INFO] Collecting from: VnExpress International
+2026-12-02 01:21:46,232 [INFO]   Scraped VnExpress International: 20 articles
+2026-12-02 01:21:47,734 [INFO] Collecting from: Bangkok Post — Business
+2026-12-02 01:21:49,703 [INFO]   Scraped Bangkok Post — Business: 20 articles
+2026-12-02 01:21:51,204 [INFO] Collecting from: The Jakarta Post — Business
+2026-12-02 01:21:51,811 [INFO]   Scraped The Jakarta Post — Business: 20 articles
+2026-12-02 01:21:53,312 [INFO] Collecting from: Inquirer Business (Philippines)
+2026-12-02 01:21:53,445 [WARNING] Attempt 1/3 failed for https://business.inquirer.net/: 403 Client Error: Forbidden for url: https://business.inquirer.net/
+2026-12-02 01:21:54,523 [WARNING] Attempt 2/3 failed for https://business.inquirer.net/: 403 Client Error: Forbidden for url: https://business.inquirer.net/
+2026-12-02 01:21:56,599 [WARNING] Attempt 3/3 failed for https://business.inquirer.net/: 403 Client Error: Forbidden for url: https://business.inquirer.net/
+2026-12-02 01:22:02,101 [INFO] Collecting from: Taipei Times — Business
+2026-12-02 01:22:02,279 [INFO]   Scraped Taipei Times — Business: 20 articles
+2026-12-02 01:22:03,780 [INFO] Collecting from: South China Morning Post — Transport (HK)
+2026-12-02 01:22:04,929 [INFO]   Scraped South China Morning Post — Transport (HK): 20 articles
+2026-12-02 01:22:06,431 [INFO] Collecting from: Channel News Asia — Business
+2026-12-02 01:22:06,792 [INFO]   Scraped Channel News Asia — Business: 20 articles
+2026-12-02 01:22:08,293 [INFO] Collecting from: Australian Aviation
+2026-12-02 01:22:11,021 [WARNING] Attempt 1/3 failed for https://australianaviation.com.au/category/news/: 404 Client Error: Not Found for url: https://australianaviation.com.au/category/news/
+2026-12-02 01:22:13,385 [WARNING] Attempt 2/3 failed for https://australianaviation.com.au/category/news/: 404 Client Error: Not Found for url: https://australianaviation.com.au/category/news/
+2026-12-02 01:22:16,727 [WARNING] Attempt 3/3 failed for https://australianaviation.com.au/category/news/: 404 Client Error: Not Found for url: https://australianaviation.com.au/category/news/
+2026-12-02 01:22:22,228 [INFO] Collecting from: RNZ Pacific
+2026-12-02 01:22:22,985 [INFO]   Scraped RNZ Pacific: 20 articles
+2026-12-02 01:22:24,487 [INFO] Total raw articles collected: 229
+2026-12-02 01:22:24,487 [INFO] Title-based dedup: dropped 25 near-duplicate article(s) from mirror sources
+2026-12-02 01:22:25,866 [INFO]   Tavily 'Weihai Guangtai GSE Southeast Asia contract 2...': 5 results
+2026-12-02 01:22:27,528 [INFO]   Tavily 'CIMC Tianda ground support equipment export A...': 5 results
+2026-12-02 01:22:30,974 [INFO]   Tavily 'Chinese GSE manufacturer Asia Pacific tender ...': 5 results
+2026-12-02 01:22:34,777 [INFO]   Tavily 'Japan airport ground handling GSE tender 2026...': 5 results
+2026-12-02 01:22:37,134 [INFO]   Tavily 'ANA JAL fleet ground support equipment 2026...': 5 results
+2026-12-02 01:22:39,664 [INFO]   Tavily 'South Korea airport ground support equipment ...': 5 results
+2026-12-02 01:22:41,523 [INFO]   Tavily 'Korean Air Asiana fleet GSE 2026...': 5 results
+2026-12-02 01:22:44,380 [INFO]   Tavily 'Indonesia airport ground handling equipment t...': 5 results
+2026-12-02 01:22:46,124 [INFO]   Tavily 'Garuda Indonesia Lion Air fleet expansion 202...': 5 results
+2026-12-02 01:22:47,872 [INFO]   Tavily 'Thailand airport ground support equipment ten...': 5 results
+2026-12-02 01:22:49,784 [INFO]   Tavily 'Thai Airways Bangkok Airways fleet GSE 2026...': 5 results
+2026-12-02 01:22:51,472 [INFO]   Tavily 'Vietnam airport ground handling equipment ten...': 5 results
+2026-12-02 01:22:53,129 [INFO]   Tavily 'Vietnam Airlines VietJet fleet expansion GSE ...': 5 results
+2026-12-02 01:22:55,317 [INFO]   Tavily 'Philippines airport ground support equipment ...': 4 results
+2026-12-02 01:22:57,382 [INFO]   Tavily 'Cebu Pacific Philippine Airlines fleet GSE 20...': 5 results
+2026-12-02 01:22:59,141 [INFO]   Tavily 'Hong Kong airport ground handling equipment 2...': 5 results
+2026-12-02 01:23:01,002 [INFO]   Tavily 'Cathay Pacific ground support fleet 2026...': 5 results
+2026-12-02 01:23:03,804 [INFO]   Tavily 'Taiwan airport ground support equipment tende...': 5 results
+2026-12-02 01:23:05,654 [INFO]   Tavily 'EVA Air China Airlines Taiwan fleet GSE 2026...': 5 results
+2026-12-02 01:23:07,346 [INFO]   Tavily 'Bangladesh Sri Lanka Pakistan airport ground ...': 5 results
+2026-12-02 01:23:09,134 [INFO]   Tavily 'Nepal Bhutan airport infrastructure ground eq...': 5 results
+2026-12-02 01:23:10,934 [INFO]   Tavily 'Malaysia Singapore airport ground support equ...': 5 results
+2026-12-02 01:23:12,750 [INFO]   Tavily 'Myanmar Cambodia Laos airport infrastructure ...': 5 results
+2026-12-02 01:23:14,316 [INFO]   Tavily 'Australia airport ground support equipment te...': 5 results
+2026-12-02 01:23:16,015 [INFO]   Tavily 'New Zealand Pacific islands airport ground ha...': 5 results
+2026-12-02 01:23:17,662 [INFO]   Tavily 'Asia Pacific ground handler M&A Swissport Men...': 5 results
+2026-12-02 01:23:19,369 [INFO]   Tavily 'Asia Pacific electric GSE diesel ban airport ...': 5 results
+2026-12-02 01:23:19,869 [INFO] Tavily total: 134 articles found
+2026-12-02 01:23:19,871 [INFO] Total after Tavily: 338 articles
+2026-12-02 01:23:19,871 [INFO] Competitor brief: skipping (runs Mondays only)
+2026-12-02 01:23:19,875 [INFO]   KEPT [Taipei Times — Business] US warns on risks as China retaliates against its tariffs2026-12-02US  — matched: ['tariff']
+2026-12-02 01:23:19,876 [INFO]   KEPT [Taipei Times — Business] CHPT to expand on chip test demand2026-12-01EARNINGS BOOST:Sales linke — matched: ['revenue']
+2026-12-02 01:23:19,876 [INFO]   KEPT [Taipei Times — Business] MediaTek seeks loan amid custom AI chip push2026-12-01REVENUE OUTLOOK: — matched: ['revenue', 'semiconductor']
+2026-12-02 01:23:19,877 [INFO]   KEPT [Taipei Times — Business] US would tighten controls if chips reach China, Trump adviser says2026 — matched: ['semiconductor']
+2026-12-02 01:23:19,877 [INFO]   KEPT [South China Morning Post — Transport (HK)] Cathay Pacific — matched: ['Cathay Pacific']
+2026-12-02 01:23:19,880 [INFO]   KEPT [Tavily Search] https://www.linkedin.com/in/gwenn-hervet — matched: ['ground support', 'tractor', 'Weihai Guangtai']
+2026-12-02 01:23:19,881 [INFO]   KEPT [Tavily Search] #guangtai #ghiasian #gse #aviation #singapore #businessgrowth #guangta — matched: ['gse', 'Weihai Guangtai', 'Guangtai']
+2026-12-02 01:23:19,881 [INFO]   KEPT [Tavily Search] Weihai Guangtai Airport Equipment Company 2026 Profile: Stock Performa — matched: ['gse', 'Weihai Guangtai', 'Guangtai']
+2026-12-02 01:23:19,881 [INFO]   KEPT [Tavily Search] Ground Handling - SATS and Weihai Guangtai to trial advanced GSE — matched: ['gse', 'Weihai Guangtai', 'Guangtai']
+2026-12-02 01:23:19,881 [INFO]   KEPT [Tavily Search] WEIHAI GUANGTAI AIRPORT EQUIPMENT - GSE Expo Europe 2026 — matched: ['ground support', 'gse', 'Weihai Guangtai']
+2026-12-02 01:23:19,882 [INFO]   KEPT [Tavily Search] Shenzhen CIMC-Tianda Airport Support 2026 Company Profile: Valuation,  — matched: ['loader', 'apron', 'CIMC']
+2026-12-02 01:23:19,882 [INFO]   KEPT [Tavily Search] Asia-Pacific Ground Support Equipment Market | Trends, Size — matched: ['ground support', 'tractor', 'loader']
+2026-12-02 01:23:19,882 [INFO]   KEPT [Tavily Search] Shenzhen Cimc-tianda Airport Support Ltd, Shenzhen, China — matched: ['CIMC Tianda', 'CIMC']
+2026-12-02 01:23:19,883 [INFO]   KEPT [Tavily Search] Shenzhen CIMC Tianda Airport Support Co., Ltd._Baiduwiki — matched: ['passenger boarding bridge', 'CIMC Tianda', 'CIMC']
+2026-12-02 01:23:19,883 [INFO]   KEPT [Tavily Search] SHENZHEN CIMC-TIANDA AIRPORT SUPPORT LTD — matched: ['CIMC']
+2026-12-02 01:23:19,883 [INFO]   KEPT [Tavily Search] Taking advantage of the APEC momentum, expanding the Asia-Pacific terr — matched: ['gse', 'Malaysia Airlines', 'Tianyi']
+2026-12-02 01:23:19,884 [INFO]   KEPT [Tavily Search] Jiangsu Tianyi Aviation Industry Co., Ltd. | Aircraft ground support M — matched: ['ground support', 'gse', 'Jiangsu Tianyi']
+2026-12-02 01:23:19,884 [INFO]   KEPT [Tavily Search] SATS collaborates with global GSE manufacturer Guangtai to drive innov — matched: ['ground support', 'gse', 'Guangtai']
+2026-12-02 01:23:19,884 [INFO]   KEPT [Tavily Search] Tender for Airside Ground Support Equipment (gse) With Related Service — matched: ['ground support', 'gse']
+2026-12-02 01:23:19,885 [INFO]   KEPT [Tavily Search] Weihai Guangtai Signs 5-Year SATS Tender for Ground Support Equipment  — matched: ['ground support', 'gse', 'Weihai Guangtai']
+2026-12-02 01:23:19,885 [INFO]   KEPT [Tavily Search] GSE Innovation Trends: Shaping Airport Operations in 2026 - Adapt GSE — matched: ['gse']
+2026-12-02 01:23:19,885 [INFO]   KEPT [Tavily Search] Japan Airlines Expands Autonomous GSE Operations to Fukuoka Airport |  — matched: ['gse', 'autonomous gse', 'JAL']
+2026-12-02 01:23:19,885 [INFO]   KEPT [Tavily Search] Japan Airlines pilots humanoid ground handling robots - Airside Intern — matched: ['JAL', 'Japan Airlines']
+2026-12-02 01:23:19,886 [INFO]   KEPT [Tavily Search] Comprehensive Japan Airport Ground Handling Systems Market Study: Prod — matched: ['tractor', 'baggage']
+2026-12-02 01:23:19,886 [INFO]   KEPT [Tavily Search] Japan Airlines deploys humanoid robots at Tokyo Haneda, addressing 20% — matched: ['ground support', 'JAL', 'Japan Airlines']
+2026-12-02 01:23:19,887 [INFO]   KEPT [Tavily Search] Integrated Report 2026 — matched: ['ground support', 'ANA']
+2026-12-02 01:23:19,887 [INFO]   KEPT [Tavily Search] JAL Launches Level 4 Autonomous Cargo Towing at Fukuoka Airport, Third — matched: ['ground support', 'tractor', 'JAL']
+2026-12-02 01:23:19,887 [INFO]   KEPT [Tavily Search] JAL breaks ground on next-generation landing gear overhaul facility at — matched: ['JAL', 'Japan Airlines']
+2026-12-02 01:23:19,888 [INFO]   KEPT [Tavily Search] JAL Takes Driverless Cargo Towing Beyond Tokyo with Fukuoka Airport La — matched: ['ground support', 'tractor', 'JAL']
+2026-12-02 01:23:19,888 [INFO]   KEPT [Tavily Search] Ground Support Equipment Market in South Korea | Report - IndexBox - P — matched: ['ground support', 'gse', 'hybrid gse']
+2026-12-02 01:23:19,888 [INFO]   KEPT [Tavily Search] Aircraft Ground Support Equipment Market in South Korea | Report - Ind — matched: ['ground support']
+2026-12-02 01:23:19,889 [INFO]   KEPT [Tavily Search] South Korea Airport Ground Handling Systems Market Key Highlights 2026 — matched: ['ground support']
+2026-12-02 01:23:19,889 [INFO]   KEPT [Tavily Search] South Korea Airport Ground Support Equipment Market — matched: ['ground support']
+2026-12-02 01:23:19,889 [INFO]   KEPT [Tavily Search] Aircraft Ground Support Equipment Market Size, Share, Trends 2036 — matched: ['ground support']
+2026-12-02 01:23:19,889 [INFO]   KEPT [Tavily Search] Korean Air vs Asiana: Which to Book in 2026 | AeroCorner — matched: ['Korean Air']
+2026-12-02 01:23:19,890 [INFO]   KEPT [Tavily Search] Asiana vs Korean Air: Which to Book Before the 2026 Merger? — matched: ['Korean Air']
+2026-12-02 01:23:19,890 [INFO]   KEPT [Tavily Search] Korean Air signs record 103-jet Boeing order after Asiana - AeroMornin — matched: ['Korean Air', 'Asiana Airlines']
+2026-12-02 01:23:19,890 [INFO]   KEPT [Tavily Search] Korean Air Fleet 2026: Complete Aircraft Guide (164 Planes) — matched: ['Korean Air']
+2026-12-02 01:23:19,891 [INFO]   KEPT [Tavily Search] Asiana Airlines - Strategic Analysis and Outlook Report 2026 (Updated) — matched: ['Korean Air', 'Asiana Airlines']
+2026-12-02 01:23:19,891 [INFO]   KEPT [Tavily Search] https://www.linkedin.com/company/pt-jasa-angkasa-semesta-tbk — matched: ['ground support', 'gse']
+2026-12-02 01:23:19,891 [INFO]   KEPT [Tavily Search] Celebi Aviation Expands Ground Handling Services in Indonesia | Celebi — matched: ['Celebi']
+2026-12-02 01:23:19,891 [INFO]   KEPT [Tavily Search] Indonesia Ground Support Equipment Market Share, Companies & Trends Re — matched: ['ground support']
+2026-12-02 01:23:19,892 [INFO]   KEPT [Tavily Search] Indonesia Ground Support Equipment Market Share, Companies & Trends Re — matched: ['ground support', 'baggage', 'apron']
+2026-12-02 01:23:19,892 [INFO]   KEPT [Tavily Search] Lion Air - Strategic Analysis and Outlook Report 2026 (Updated) — matched: ['Lion Air']
+2026-12-02 01:23:19,892 [INFO]   KEPT [Tavily Search] How Garuda Indonesia Is Tackling This Year’s Hajj Flying – Airport Spo — matched: ['Garuda Indonesia']
+2026-12-02 01:23:19,892 [INFO]   KEPT [Tavily Search] Garuda to Carry 90,933, Lion Air 11,791 Pilgrims for 2025 Hajj — matched: ['Garuda Indonesia', 'Lion Air']
+2026-12-02 01:23:19,892 [INFO]   KEPT [Tavily Search] How Garuda Indonesia is Expanding Its Network in 2026 with New Routes, — matched: ['Garuda Indonesia']
+2026-12-02 01:23:19,893 [INFO]   KEPT [Tavily Search] Garuda Indonesia Expands to Australia, India, and China with New Route — matched: ['Garuda Indonesia']
+2026-12-02 01:23:19,893 [INFO]   KEPT [Tavily Search] Airport ground support equipment and vehicle tenders (51 open) — matched: ['ground support']
+2026-12-02 01:23:19,893 [INFO]   KEPT [Tavily Search] CPV 48130000 Tenders - Aviation ground support and test software packa — matched: ['ground support']
+2026-12-02 01:23:19,894 [INFO]   KEPT [Tavily Search] SKY ICT Eyes THB67 Billion Apron and Ground Services Project at Suvarn — matched: ['apron']
+2026-12-02 01:23:19,894 [INFO]   KEPT [Tavily Search] AOTGA Lands Dual Suvarnabhumi Contracts for THB67 Billion — matched: ['ground support', 'apron']
+2026-12-02 01:23:19,894 [INFO]   KEPT [Tavily Search] Thai Airways Adds New Jets in 2026 to Power Bangkok Hub — matched: ['Thai Airways']
+2026-12-02 01:23:19,894 [INFO]   KEPT [Tavily Search] Thai Airways - Fleet Strategy, Route Network & Company Analysis Report — matched: ['Thai Airways']
+2026-12-02 01:23:19,895 [INFO]   KEPT [Tavily Search] Thai Airways International vs Bangkok Airways — matched: ['Thai Airways', 'Bangkok Airways']
+2026-12-02 01:23:19,895 [INFO]   KEPT [Tavily Search] thai airways fleet 2026 — matched: ['Thai Airways']
+2026-12-02 01:23:19,895 [INFO]   KEPT [Tavily Search] Thai Airways in talks to lease 10 Boeing 787s as fleet targets 100 air — matched: ['fleet expansion', 'revenue', 'Thai Airways']
+2026-12-02 01:23:19,895 [INFO]   KEPT [Tavily Search] Information of invitation for bid of procuring package: "Provision of  — matched: ['Vietnam Airlines']
+2026-12-02 01:23:19,896 [INFO]   KEPT [Tavily Search] Provision of Ground Handling Services for Vietnam Airlines at BOM airp — matched: ['Vietnam Airlines']
+2026-12-02 01:23:19,896 [INFO]   KEPT [Tavily Search] Provision Of Ground .. Tender in Vietnam, ID 4540576 | Tender Impulse — matched: ['Vietnam Airlines']
+2026-12-02 01:23:19,897 [INFO]   KEPT [Tavily Search] Vietnam Aviation Expansion Accelerates as Vietnam Airlines, Vietjet, B — matched: ['Vietnam Airlines', 'Bamboo Airways']
+2026-12-02 01:23:19,897 [INFO]   KEPT [Tavily Search] Vietjet Enters Peak Travel Season with Record-Breaking Fleet Expansion — matched: ['fleet expansion']
+2026-12-02 01:23:19,898 [INFO]   KEPT [Tavily Search] Procurement Of Ground Support Equipment And Vehicle For The Enhancemen — matched: ['ground support']
+2026-12-02 01:23:19,898 [INFO]   KEPT [Tavily Search] Procurement of G.. Tender in Philippines, ID 13606242 | Tender Impulse — matched: ['ground support']
+2026-12-02 01:23:19,899 [INFO]   KEPT [Tavily Search] Cebu Pacific Expands Electric GSE Fleet at Davao Airport | Aviation Pr — matched: ['gse', 'Cebu Pacific']
+2026-12-02 01:23:19,899 [INFO]   KEPT [Tavily Search] Cebu Pacific - Strategic Analysis and Outlook Report 2026 (Updated) — matched: ['Cebu Pacific']
+2026-12-02 01:23:19,899 [INFO]   KEPT [Tavily Search] Cebu Pacific Airlines Complete Guide 2026 - Fly Search Engine Pro — matched: ['Cebu Pacific']
+2026-12-02 01:23:19,900 [INFO]   KEPT [Tavily Search] Philippines' Cebu Pacific GTF recovery may slip to 2028 - ch-aviation — matched: ['Cebu Pacific']
+2026-12-02 01:23:19,900 [INFO]   KEPT [Tavily Search] Cebu Pacific vs AirAsia Philippines — matched: ['AirAsia', 'Cebu Pacific', 'AirAsia Philippines']
+2026-12-02 01:23:19,900 [INFO]   KEPT [Tavily Search] Ground Support Equipment Jobs in Hong Kong - Nov 2026 | Jobsdb — matched: ['ground support']
+2026-12-02 01:23:19,901 [INFO]   KEPT [Tavily Search] https://www.hongkongairport.com/iwov-resources/html/hkairportnews/2026 — matched: ['ground support']
+2026-12-02 01:23:19,901 [INFO]   KEPT [Tavily Search] Ground handling service providers at Hong Kong International Airport · — matched: ['機場']
+2026-12-02 01:23:19,901 [INFO]   KEPT [Tavily Search] Hong Kong International Airport | XOPS Solutions News — matched: ['ground support', 'gse']
+2026-12-02 01:23:19,901 [INFO]   KEPT [Tavily Search] INSIDE CATHAY PACIFIC'S MASSIVE 100+ AIRCRAFT ORDER: Cathay Pacific Ex — matched: ['Cathay Pacific']
+2026-12-02 01:23:19,902 [INFO]   KEPT [Tavily Search] 2026_cx_interim_report_en.pdf — matched: ['Cathay Pacific', 'HK Express']
+2026-12-02 01:23:19,902 [INFO]   KEPT [Tavily Search] Cathay Pacific Achieves Nine Point Five Percent Profit Growth and Anno — matched: ['Cathay Pacific']
+2026-12-02 01:23:19,902 [INFO]   KEPT [Tavily Search] Cathay Pacific - Strategic Analysis and Outlook Report 2026 (Updated) — matched: ['Cathay Pacific']
+2026-12-02 01:23:19,903 [INFO]   KEPT [Tavily Search] Cathay Pacific Is Hiring 3,000 Staff in 2026 | Pilotium — matched: ['Cathay Pacific']
+2026-12-02 01:23:19,903 [INFO]   KEPT [Tavily Search] Taiwan Ground Support Equipment Market Trends: Focusing on Taiwan Grou — matched: ['ground support', 'lithium']
+2026-12-02 01:23:19,903 [INFO]   KEPT [Tavily Search] The Taiwan Aircraft Ground Support Equipment Market insights cover his — matched: ['ground support', 'revenue', 'Shenzhen TECHKING']
+2026-12-02 01:23:19,904 [INFO]   KEPT [Tavily Search] Taiwan Airport Ground Support Equipment Market Size and Forecasts 2032 — matched: ['ground support', 'airport expansion']
+2026-12-02 01:23:19,904 [INFO]   KEPT [Tavily Search] Air China vs EVA Air: Which Airline Is Better? — matched: ['EVA Air']
+2026-12-02 01:23:19,905 [INFO]   KEPT [Tavily Search] Taiwanese Comparison: What Sets EVA Air & China Airlines Apart? — matched: ['China Airlines', 'EVA Air']
+2026-12-02 01:23:19,905 [INFO]   KEPT [Tavily Search] Taiwan's Eva Air considers new destinations as aircraft fleet expands  — matched: ['EVA Air']
+2026-12-02 01:23:19,905 [INFO]   KEPT [Tavily Search] Taiwan's Eva Air considers new destinations as aircraft fleet expands  — matched: ['EVA Air']
+2026-12-02 01:23:19,906 [INFO]   KEPT [Tavily Search] EVA Air - Strategic Analysis and Outlook Report 2026 (Updated) — matched: ['EVA Air']
+2026-12-02 01:23:19,907 [INFO]   KEPT [Tavily Search] Biman Bangladesh Airlines gets UL’s three-year Dhaka ground handling c — matched: ['Biman Bangladesh', 'SriLankan Airlines']
+2026-12-02 01:23:19,908 [INFO]   KEPT [Tavily Search] Nepal – Airport and Ground Support Equipment | export.gov — matched: ['ground support']
+2026-12-02 01:23:19,908 [INFO]   KEPT [Tavily Search] Guinault Expands Asia Footprint With Five-Year SATS Deal in Singapore  — matched: ['Guinault']
+2026-12-02 01:23:19,908 [INFO]   KEPT [Tavily Search] GUINAULT Signs 5-Year Contract with SATS Singapore Hub for Supply, Ins — matched: ['ground support', 'gpu', 'Guinault']
+2026-12-02 01:23:19,909 [INFO]   KEPT [Tavily Search] Changi's GSE Evolution: Key Trends for 2026 & Beyond - Adapt GSE — matched: ['ground support', 'gse']
+2026-12-02 01:23:19,909 [INFO]   KEPT [Tavily Search] MRO Asia-Pacific 2026 Singapore: Dates, Venue & Visa Guide — matched: ['gse', 'AGSE']
+2026-12-02 01:23:19,910 [INFO]   KEPT [Tavily Search] Infrastructure & PPPs in Singapore, Laos and Cambodia - Q3 2026 Update — matched: ['airport expansion']
+2026-12-02 01:23:19,910 [INFO]   KEPT [Tavily Search] Australia Airport Tenders, Bids & RFPs 2026 — matched: ['ground support']
+2026-12-02 01:23:19,911 [INFO]   KEPT [Tavily Search] Australia Ground Support Equipment Market Size, 2034 — matched: ['ground support']
+2026-12-02 01:23:19,911 [INFO]   KEPT [Tavily Search] Australia Airport Ground Support Vehicles Market, Size, Share, Sales,  — matched: ['ground support', 'baggage']
+2026-12-02 01:23:19,911 [INFO]   KEPT [Tavily Search] Ground Support Equipment | TenderHub — matched: ['ground support']
+2026-12-02 01:23:19,912 [INFO]   KEPT [Tavily Search] Australia Ground Support Equipment Market: Powering the Next Era of Av — matched: ['ground support', 'gse']
+2026-12-02 01:23:19,912 [INFO]   KEPT [Tavily Search] News briefs from July 2026 – Aero South Pacific — matched: ['Lion Air']
+2026-12-02 01:23:19,913 [INFO]   KEPT [Tavily Search] Swissport to offer ground handling services to Air New Zealand — matched: ['Air New Zealand', 'Swissport']
+2026-12-02 01:23:19,913 [INFO]   KEPT [Tavily Search] Airport Operations in New Zealand Industry Analysis, 2026 — matched: ['baggage']
+2026-12-02 01:23:19,913 [INFO]   KEPT [Tavily Search] [PDF] Menzies/Aviation Services Summary of provisional findings Notifi — matched: ['Swissport', 'Dnata']
+2026-12-02 01:23:19,914 [INFO]   KEPT [Tavily Search] Ground Handling Companies: Who Turns Your Jet | MiGFlug — matched: ['Singapore Airlines', 'Swissport']
+2026-12-02 01:23:19,914 [INFO]   KEPT [Tavily Search] Ground Handling - Tag — matched: ['gse', 'ramp', 'Qantas']
+2026-12-02 01:23:19,914 [INFO]   KEPT [Tavily Search] Ground Handling - Articles - Ground Handling — matched: ['gse', 'Swissport', 'Menzies Aviation']
+2026-12-02 01:23:19,914 [INFO]   KEPT [Tavily Search] Ground Handling | Airports International — matched: ['Swissport', 'Menzies Aviation']
+2026-12-02 01:23:19,915 [INFO]   KEPT [Tavily Search] Electric Ground Support Equipment in 2026: What Airports, FBOs and MRO — matched: ['ground support', 'gse', 'apron']
+2026-12-02 01:23:19,915 [INFO]   KEPT [Tavily Search] An airport in Southeast Asia apron operations. — ZCForest — matched: ['ground support', 'apron']
+2026-12-02 01:23:19,915 [INFO]   KEPT [Tavily Search] Sustainability Push at Asian Airports - ITW GSE — matched: ['gse', 'gpu', 'passenger boarding bridge']
+2026-12-02 01:23:19,916 [INFO]   KEPT [Tavily Search] Sustainability Push at Asian Airports - ITW GSE — matched: ['gse', 'gpu', 'passenger boarding bridge']
+2026-12-02 01:23:19,916 [INFO]   KEPT [Tavily Search] Airside Ground Support Equipment Electrification Market Research Repor — matched: ['ground support']
+2026-12-02 01:23:19,916 [INFO] Relevant articles after filtering: 111
+2026-12-02 01:23:19,916 [INFO] After prioritization: 106 Tavily, 0 competitor, 5 scraped
+2026-12-02 01:23:19,916 [INFO] Enriching up to 20 articles with body excerpts...
+2026-12-02 01:23:47,292 [INFO] Enrichment complete.
+2026-12-02 01:23:47,292 [INFO] Balanced batch: 5 scraped, 45 Tavily/competitor (of 111 total relevant articles)
+2026-12-02 01:23:47,292 [WARNING] Capped input at 50 articles (had 111).
+2026-12-02 01:23:47,317 [INFO] Sending 50 articles to DeepSeek...
+2026-12-02 01:23:48,038 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-02 01:24:42,425 [INFO] DeepSeek response: 35396 chars, finish_reason=length
+2026-12-02 01:24:42,425 [INFO] Raw DeepSeek output saved to reports/debug_raw.txt
+2026-12-02 01:24:42,425 [WARNING] TRUNCATION CONFIRMED BY API: finish_reason=length. Reduce DEEPSEEK_MAX_ARTICLES (currently 50) — deepseek-chat's output ceiling is a hard limit, raising max_tokens further will not help.
+2026-12-02 01:24:42,425 [WARNING] TRUNCATION DETECTED: 40 signal starts but only 39 ends. Raise max_tokens or reduce input.
+2026-12-02 01:24:42,425 [WARNING] TRUNCATION DETECTED: signals found but no SUMMARY block. Output was cut before the end.
+2026-12-02 01:24:42,429 [INFO] Parsed: 39 signals, summary=NO
+2026-12-02 01:24:42,455 [INFO] Report saved: /home/runner/work/agent_aviation_industry_APAC/agent_aviation_industry_APAC/reports/gse_veille_report_2026-12-02.html (and reports/latest.html)
+2026-12-02 01:24:42,455 [INFO] Done.
