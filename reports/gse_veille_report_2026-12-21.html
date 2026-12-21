@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GSE Intelligence Brief — December 21, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#0f172a;--ink-2:#334155;--ink-3:#64748b;--ink-4:#94a3b8;
+  --surface:#ffffff;--surface-1:#f8fafc;--border:#e2e8f0;
+  --radius:8px;--radius-lg:12px;
+}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+      background:#f0f2f5;color:var(--ink);line-height:1.6;padding:32px 16px 64px}
+.wrapper{max-width:900px;margin:0 auto}
+.masthead{background:var(--ink);border-radius:var(--radius-lg) var(--radius-lg) 0 0;
+           padding:28px 36px 24px}
+.masthead-eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;
+                   letter-spacing:.12em;text-transform:uppercase;
+                   color:#64748b;margin-bottom:8px}
+.masthead-title{font-size:22px;font-weight:600;letter-spacing:-.02em;
+                 color:#fff;margin-bottom:12px}
+.masthead-meta{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.meta-item{font-size:13px;color:#94a3b8;display:flex;align-items:center;gap:6px}
+.meta-item strong{color:#e2e8f0;font-weight:500}
+.masthead-counters{display:flex;gap:8px;flex-wrap:wrap;
+                    margin-top:16px;padding-top:16px;border-top:1px solid #1e293b}
+.counter-pill{font-size:11px;font-weight:500;padding:3px 10px;
+               border-radius:20px;letter-spacing:.02em}
+.card-body{background:var(--surface);border:1px solid var(--border);
+            border-top:none;border-radius:0 0 var(--radius-lg) var(--radius-lg);
+            padding:36px}
+.section-header{display:flex;align-items:center;gap:10px;
+                 margin-bottom:20px;padding-bottom:12px;
+                 border-bottom:1px solid var(--border)}
+.section-header h2{font-size:13px;font-weight:600;text-transform:uppercase;
+                    letter-spacing:.08em;color:var(--ink-3)}
+.section-divider{margin:36px 0;border:none;border-top:1px solid var(--border)}
+.exec-panel{background:var(--ink);border-radius:var(--radius-lg);
+             padding:24px 28px;margin-bottom:32px;
+             color:#e2e8f0;font-size:15px;line-height:1.75}
+.exec-panel-label{font-family:'IBM Plex Mono',monospace;font-size:10px;
+                   letter-spacing:.1em;text-transform:uppercase;
+                   color:#475569;margin-bottom:10px}
+.exec-panel p{margin:0}
+.signal-card{border:1px solid var(--border);border-radius:var(--radius-lg);
+              margin-bottom:16px;overflow:hidden;
+              transition:box-shadow .15s}
+.signal-card:hover{box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.signal-card-header{padding:16px 20px;background:var(--surface-1);
+                     display:flex;align-items:flex-start;gap:12px}
+.signal-badge{font-size:11px;font-weight:600;padding:3px 9px;
+               border-radius:20px;white-space:nowrap;
+               letter-spacing:.03em;margin-top:2px;flex-shrink:0}
+.signal-headline{font-size:15px;font-weight:600;
+                  color:var(--ink);line-height:1.4}
+.signal-headline p{margin:0}
+.signal-body{padding:20px;display:grid;gap:16px}
+.signal-section-label{font-size:10px;font-weight:600;text-transform:uppercase;
+                        letter-spacing:.1em;color:var(--ink-4);margin-bottom:4px}
+.signal-section-text{font-size:14px;color:var(--ink-2);line-height:1.65}
+.signal-section-text p{margin:0}
+.signal-action .signal-section-text{color:var(--ink);font-weight:500}
+.signal-source{padding-top:12px;border-top:1px dashed var(--border);
+                font-size:12px;color:var(--ink-4);
+                display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.source-label{font-weight:600;text-transform:uppercase;letter-spacing:.06em;
+               font-size:10px;color:var(--ink-4);margin-right:4px}
+.signal-source a{color:#2563eb;text-decoration:none;font-weight:500}
+.signal-source a:hover{text-decoration:underline}
+.source-name{color:var(--ink-4)}
+.watch-panel{background:#fffbeb;border:1px solid #fde68a;
+              border-radius:var(--radius-lg);padding:20px 24px;margin-bottom:16px}
+.watch-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                    letter-spacing:.08em;color:#92400e;margin-bottom:12px}
+.watch-panel ol{padding-left:20px;display:grid;gap:6px}
+.watch-panel li{font-size:14px;color:#78350f;line-height:1.5}
+.watch-panel li p{margin:0}
+.risk-panel{background:#fef2f2;border:1px solid #fecaca;
+             border-radius:var(--radius-lg);padding:20px 24px}
+.risk-panel-label{font-size:11px;font-weight:600;text-transform:uppercase;
+                   letter-spacing:.08em;color:#991b1b;margin-bottom:8px}
+.risk-panel-text{font-size:14px;color:#7f1d1d;line-height:1.6;font-weight:500}
+.risk-panel-text p{margin:0}
+.sources-panel{background:var(--surface-1);border:1px solid var(--border);
+                border-radius:var(--radius);padding:16px 20px;margin-top:36px}
+.sources-panel-label{font-size:10px;font-weight:600;text-transform:uppercase;
+                       letter-spacing:.1em;color:var(--ink-4);margin-bottom:10px}
+.sources-panel ul{list-style:none;display:flex;flex-wrap:wrap;
+                   gap:6px 0;column-gap:24px;columns:2}
+.sources-panel li{font-size:12px;color:var(--ink-3);break-inside:avoid}
+.sources-panel li::before{content:"·";margin-right:6px;color:var(--ink-4)}
+.page-footer{text-align:center;font-size:11px;color:var(--ink-4);
+              margin-top:24px;font-family:'IBM Plex Mono',monospace;
+              letter-spacing:.04em}
+@media(max-width:600px){
+  body{padding:12px 8px 48px}
+  .masthead,.card-body{padding:20px 16px}
+  .sources-panel ul{columns:1}
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+<div class="masthead">
+  <div class="masthead-eyebrow">TLD Group · Market Intelligence</div>
+  <div class="masthead-title">GSE Intelligence Brief — Asia-Pacific (ex-Mainland China)</div>
+  <div class="masthead-meta">
+    <div class="meta-item"><span>Date</span><strong>December 21, 2026</strong></div>
+    <div class="meta-item"><span>Generated</span><strong>14:25</strong></div>
+    <div class="meta-item"><span>Articles analyzed</span><strong>107</strong></div>
+    <div class="meta-item"><span>Signals</span><strong>41</strong></div>
+  </div>
+  <div class="masthead-counters"><span class="counter-pill" style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">2 Critical</span><span class="counter-pill" style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">5 Important</span><span class="counter-pill" style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">12 Watch</span><span class="counter-pill" style="background:#f9fafb;color:#374151;border:1px solid #e5e7eb;">22 Info</span></div>
+</div>
+
+<div class="card-body">
+
+  
+<div style="background:#fef9c3;border:1px solid #fde047;border-radius:8px;
+            padding:12px 16px;margin-bottom:24px;font-size:13px;color:#713f12;">
+  <strong>Warning:</strong> DeepSeek confirmed its response was cut off
+  (finish_reason=length) — some signals or the summary block are likely
+  missing. Reduce DEEPSEEK_MAX_ARTICLES; deepseek-chat's output ceiling is a
+  hard limit, so raising max_tokens further will not help.
+</div>
+
+  
+
+  <div class="section-header"><h2>Signals</h2></div>
+  
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <h3 class="signal-headline">Guangtai signs 5-year framework contract with SATS Singapore Hub</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Weihai Guangtai signed a five-year framework agreement with SATS Singapore Hub at the GHI Asia conference, covering supply, installation, testing and commissioning of airport GSE with an explicit electric and smart-equipment focus. SATS is one of Asia's largest ground handlers and a gateway account across Singapore, India, Indonesia and Hong Kong.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">TLD loses a multi-year anchor opportunity at a high-volume handler hub, and Guangtai gains a regional reference site that will be used to win Changi, Indonesian and Indian tenders. Expect price-led competitive pressure on electric GSE bundles across Southeast Asia for the next 24 months.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Within 48 hours, task the APAC commercial team to map SATS procurement contacts and existing TLD fleet at Singapore and Hong Kong, and prepare a counter-proposal on fleet renewal, retrofit and service-level agreements.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.sohu.com/a/1005295542_121613636" target="_blank" rel="noopener">威海广泰与新翔集团签署长期框架合同，共筑绿色智能航空新未来_空港_地面_领域</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-critical">
+  <div class="signal-card-header" style="border-left:4px solid #dc2626;">
+    <span class="signal-badge"
+          style="background:#fef2f2;color:#991b1b;border:1px solid #fecaca;">
+      Critical
+    </span>
+    <h3 class="signal-headline">Guangtai reports rapid APAC order breakthroughs, overseas business advancing</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Chinese financial media report Guangtai is achieving fast order growth across Asia-Pacific markets as part of a steady international expansion. Combined with its SATS framework win, this confirms Guangtai is shifting from opportunistic exports to structured regional account capture.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">TLD faces a competitor with improving delivery capability, local service build-out and aggressive pricing in Indonesia, Thailand, Vietnam and the Philippines. Margin erosion on standard products such as belt loaders, tractors and GPUs is the most likely consequence.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Commission a 30-day competitive teardown of Guangtai's APAC order book, pricing and lead times, and identify which TLD product lines need defensive pricing or bundling.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.stcn.com/article/detail/3981183.html" target="_blank" rel="noopener">亚太市场订单高速突破，威海广泰海外业务稳步进阶</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <h3 class="signal-headline">Guangtai named 2026 GSE Manufacturer of the Year by GHI</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">GHI Magazine awarded Weihai Guangtai its 2026 GSE Manufacturer of the Year honour, a significant reputational endorsement in the ground handling industry. Awards of this type directly influence tender shortlists and handler board-level procurement decisions.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">Guangtai's brand credibility in APAC tenders rises, weakening TLD's differentiation on quality and reliability arguments. Expect handlers to use Guangtai quotes as price benchmarks in upcoming renewals.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Prepare a counter-narrative marketing and technical dossier for APAC tenders emphasising TLD total cost of ownership, residual values and regional service coverage; brief key accounts before the next tender cycle.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.linkedin.com/posts/ghi-magazine_poghawards-gse-aviationmanufacturing-activity-7533595394627416064-az82" target="_blank" rel="noopener">Weihai Guangtai Wins 2026 GSE Manufacturer of the Year | GHI Magazine posted on the topic | LinkedIn</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">CIMC Tianda maintains active APAC marketing and event presence</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">CIMC Tianda continues to promote its airport support business through trade events and corporate channels, with a 2026 corporate document and active LinkedIn presence. The company remains a credible second Chinese challenger alongside Guangtai in regional tenders.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">Two Chinese manufacturers competing on price in APAC increases the risk of a race to the bottom on standard GSE categories, particularly in price-sensitive markets such as Indonesia, Vietnam and the Philippines.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Add CIMC Tianda to the monthly competitor dashboard and track its tender appearances and product certifications in APAC markets.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.linkedin.com/company/shenzhen-cimc-tianda-airport-support-ltd" target="_blank" rel="noopener">https://www.linkedin.com/company/shenzhen-cimc-tianda-airport-support-ltd</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">Tianyi GSE uses APEC summit to push into Asia-Pacific markets</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Jiangsu Tianyi GSE participated in the 2026 APEC Business Leaders Summit as the only private Chinese civil aviation high-end equipment manufacturer, explicitly framing the event as a platform to expand its Asia-Pacific territory. Tianyi's product range includes catering trucks, ambulifts and cargo security equipment.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">A third Chinese entrant targeting APAC niche segments such as catering trucks and ambulifts could undercut TLD in specialised categories where margins are typically higher.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Monitor Tianyi's APAC certifications and first contract wins; assess whether its niche focus overlaps with TLD's higher-margin product lines.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.tianyi-gse.com/as-the-only-private-enterprise-from-china-s-civil-aviation-high-end-equipment-manufacturing-sector-tianyi-gse-actively-participated-in-the-2026-apec-business-leaders-summit.html" target="_blank" rel="noopener">Taking advantage of the APEC momentum, expanding the Asia-Pacific territory! Tianyi GSE, as the only private enterprise participating in the high-end </a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <h3 class="signal-headline">Korean Air completes Asiana absorption under single AOC</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Korean Air has absorbed Asiana Airlines under a single air operator certificate, creating a carrier of roughly 230 aircraft, 28,100 employees and 126 cities across 41 countries by end-2026. Fleet and ground operations integration at Incheon and Gimpo will drive GSE rationalisation.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">A merged carrier will consolidate ground handling contracts and standardise its GSE fleet, creating a large but concentrated procurement opportunity and a risk of displacement for incumbent suppliers. Asiana's A380 sub-fleet retirement through the late 2020s will release surplus heavy GSE into the market.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Engage Korean Air ground operations procurement this quarter with a fleet standardisation and electrification proposal for Incheon, and position TLD for the post-merger equipment rationalisation programme.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.ch-aviation.com/news/175219-korean-air-absorbs-asiana-airlines-under-single-aoc" target="_blank" rel="noopener">Korean Air absorbs Asiana Airlines under single AOC - ch-aviation</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <h3 class="signal-headline">South Korea GSE market to reach USD 745m by 2034</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">The South Korean GSE market was valued at USD 350.7 million in 2025 and is projected to reach USD 744.65 million by 2034, growing at 8.73% CAGR, driven by airport modernisation and turnaround efficiency. This is one of the highest growth rates in the APAC region.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">Korea represents a structurally growing addressable market for TLD, with electrification and operational bottleneck relief as the stated demand drivers. A doubling of market size over nine years justifies local service and assembly investment.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Build a Korea market entry plan covering Incheon and Gimpo handler accounts, local service partnership options and an electric GSE product roadmap aligned to Korean airport emissions targets.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.imarcgroup.com/south-korea-ground-support-equipment-market" target="_blank" rel="noopener">South Korea Ground Support Equipment Market Report 2034</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">Korean powered GSE faces operational bottlenecks, analysis finds</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Industry analysis published in December 2025 highlights operational bottlenecks in South Korea's powered ground support equipment segment. This points to utilisation, charging infrastructure and fleet management constraints rather than pure equipment shortage.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">Bottleneck-driven demand favours suppliers who can offer charging infrastructure, telematics and fleet management alongside hardware, not just unit sales. TLD can differentiate on integrated solutions.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Package a Korea-specific offering combining electric GSE with depot charging design and fleet management software; test with one Incheon handler.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.linkedin.com/pulse/south-korea-powered-ground-support-equipment-operational-h5n4e" target="_blank" rel="noopener">South Korea Powered Ground Support Equipment Operational Bottlenecks</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <h3 class="signal-headline">Thai Airways targets 28 new aircraft and THB 200bn revenue in 2026</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Thai Airways plans to grow its operating fleet from around 80 aircraft at end-2025 by adding 28 new aircraft in 2026, supporting a THB 200 billion revenue target and network expansion from Suvarnabhumi. Fleet growth of this scale at a single hub typically triggers a proportional GSE procurement cycle.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">A 35% fleet increase at Suvarnabhumi implies meaningful new demand for tractors, belt loaders, loaders and passenger steps, plus ground handling capacity expansion at the hub. TLD should be positioned before the procurement specification is locked.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Open a direct dialogue with Thai Airways and its Suvarnabhumi ground handler within two weeks to influence the GSE specification and secure early tender visibility.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.travelextra.ie/thai-airways-targets-28-new-aircraft-to-support-ambitious-network-growth" target="_blank" rel="noopener">Thai Airways targets 28 new aircraft to support ambitious network growth</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">Khon Kaen Airport apron tender issued in Thailand</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">A Thai e-procurement tender for convenience and safety systems on the apron at Khon Kaen Airport was published in April 2026, covering airport equipment and baggage-handling equipment. Regional Thai airports are progressively upgrading apron infrastructure.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">Secondary Thai airports represent a growing volume segment for standard GSE where Chinese competitors are most price-aggressive. TLD needs a defined strategy for regional airport tenders.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Register on the Thai e-procurement portal and track regional airport apron tenders; assess whether a lower-cost product line is needed to compete in this segment.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://tenderimpulse.com/government-tenders/thailand/bidding-for-purchase-of-convenience-and-safety-systems-airport-apron-khon-kaen-a-12047694" target="_blank" rel="noopener">Bidding for purchas.. Tender in Thailand, ID 12047694 | Tender Impulse</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">Indonesia targets merger of three state airlines including Garuda</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Indonesian President Prabowo Subianto questioned why the state runs three airlines and pushed for consolidation, holding up Garuda Indonesia's larger fleet as evidence of state-company reform. A Pelita Air-Garuda merger is gaining traction while Lion Air was excluded from 2026 Hajj charters.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">State airline consolidation in Indonesia would concentrate GSE procurement and ground handling contracts, potentially displacing smaller suppliers and reshaping demand at Jakarta and secondary hubs. Hajj charter reallocation also shifts seasonal GSE demand between carriers.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Monitor the consolidation timeline and identify which ground handlers would inherit merged fleet support; prepare a consolidated-account proposal for Garuda Group.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://finance.yahoo.com/economy/policy/articles/indonesia-targets-merger-three-state-112113462.html?fr=sycsrp_catchall" target="_blank" rel="noopener">Indonesia targets merger of three state airlines</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">Indonesia GSE market structured around bundled ground-handling contracts</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Market research on Indonesia's GSE sector describes demand tied to aircraft turns, passenger processing, baggage movement and cargo loading, operating through procurement, leasing, refurbishment, maintenance and bundled ground-handling contracts. This confirms a leasing-heavy commercial model in the market.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">TLD's leasing and refurbishment capabilities are directly relevant to Indonesia, where bundled contracts favour suppliers who can offer financing and lifecycle services rather than one-off equipment sales.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Evaluate a leasing and refurbishment offer for Indonesian handlers, and identify local partners for maintenance and refurbishment capacity.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.kenresearch.com/indonesia-ground-support-equipment-market" target="_blank" rel="noopener">Indonesia Ground Support Equipment Market Share, Companies &amp; Trends Report 2026-2031</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-important">
+  <div class="signal-card-header" style="border-left:4px solid #d97706;">
+    <span class="signal-badge"
+          style="background:#fffbeb;color:#92400e;border:1px solid #fde68a;">
+      Important
+    </span>
+    <h3 class="signal-headline">Cathay Pacific targets 50 new destinations by 2035</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Cathay Pacific plans to add 50 new destinations by 2035, expanding North America links through code-shares and Oneworld cooperation, alongside a new Hong Kong-Almaty route with Air Astana. Network growth of this scale at the Hong Kong hub implies sustained fleet and ground capacity expansion.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">Cathay's long-term growth underpins multi-year GSE demand at Hong Kong International Airport and at Cathay's ground handling arm, creating a durable procurement pipeline for tractors, loaders and passenger equipment.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Establish a multi-year framework discussion with Cathay Pacific and its Hong Kong ground services division, positioning TLD for the 2027-2030 fleet and GSE renewal cycle.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377893/cathay-pacific-eyes-50-new-destinations-2035-it-boosts-north-america-links" target="_blank" rel="noopener">Exclusive|Cathay Pacific eyes 50 new destinations by 2035 as it boosts North America linksExpansion plan includes code-share deals, Oneworld alliance </a><span class="source-name"> — South China Morning Post — Transport (HK)</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">HK Express set to turn corner after two years of losses</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Cathay Group CEO Ronald Lam said budget carrier HK Express is on course to turn profitable after two consecutive years of losses. Returning to profitability typically unlocks deferred fleet and ground equipment investment for a low-cost carrier.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">A financially recovering HK Express is more likely to fund GSE renewal and expansion at Hong Kong, particularly cost-efficient electric equipment that reduces per-turn operating cost.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Re-engage HK Express with a cost-per-turn electrification business case once its results are confirmed.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377903/hk-express-course-turn-corner-after-2-years-losses-cathay-ceo-says" target="_blank" rel="noopener">Exclusive|HK Express on course to turn corner after 2 years of losses, Cathay CEO saysCathay Group chief executive Ronald Lam says the budget carrier’</a><span class="source-name"> — South China Morning Post — Transport (HK)</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">JAL and ANA begin full GSE sharing at Miyako Airport</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">JAL Group and ANA's Miyako Airport stations began full shared use of GSE on 17 November after an October trial, jointly using belt loaders, high-lift loaders and aircraft tractors. This is a rare example of competitor airlines pooling ground equipment at a Japanese regional airport.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">GSE pooling reduces the total number of units required at regional Japanese airports, shrinking addressable volume but increasing the importance of fleet management, utilisation and shared-asset contracting. It also signals Japanese carriers' willingness to consolidate ground equipment.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Monitor whether ANA-JAL GSE sharing spreads to other Japanese regional airports; develop a shared-fleet leasing and utilisation model to pitch to both carriers.</div>
+    </div>
+    
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">JAL trials rice bran biodiesel for GSE at Yamagata Airport</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Japan Airlines, Showa Sangyo, Boso Oil and Fat, Phytochem Products and Tohoku University launched Japan's first trial of biodiesel derived from rice bran oil byproducts for airport ground support equipment at Yamagata Airport. The initiative targets upcycling of byproducts into renewable energy for GSE.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">If Japanese carriers pursue drop-in biofuels for existing diesel GSE, the diesel phase-out timeline in Japan could lengthen, softening near-term electric GSE demand while creating retrofit and fuel-compatibility requirements.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Track the trial results and engage JAL on dual-path strategy covering both electrification and renewable diesel compatibility for TLD equipment.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://press.jal.co.jp/en/items/uploads/436e252f100857c8b1a01c0eb6d464c1dc537df0.pdf" target="_blank" rel="noopener">【Joint Press Release】Verification of Rice Bran Oil-Derived Biodiesel Fuel for Airport Ground Support Equipment Begins at Yamagata Airport</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">JAL deploys humanoid robots at Haneda amid 20% staff shortage</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Japan Airlines is deploying humanoid robots at Tokyo Haneda to address an approximately 20% ground staff shortage. Automation of ground tasks is moving from pilot to operational deployment at Japan's busiest hub.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">Labour scarcity in Japan is a structural driver for automated and semi-automated GSE, and could shift procurement criteria toward equipment that reduces headcount per turn. TLD should position automation-ready products and interfaces.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Assess which TLD product lines can be specified as automation-ready for Japanese handlers and open a technical dialogue with JAL and ANA ground operations.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.airtraveler.club/news/jal-robots-tokyo-haneda-staff-shortage" target="_blank" rel="noopener">Japan Airlines deploys humanoid robots at Tokyo Haneda, addressing 20% ground staff shortage - Air Traveler Club</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">Electric aircraft tractor market forecast to 2034 with 14-country coverage</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">A new market report segments the electric aircraft tractor and pushback market by product type, aircraft class, powertrain and end user across 14 countries and 12+ companies. Electrification of tractors is being tracked as a distinct, investable segment.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">The emergence of dedicated electric tractor market coverage signals accelerating buyer interest and new entrants. TLD's tractor line is directly exposed to both the opportunity and the competitive threat.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Obtain the report and benchmark TLD's electric tractor positioning, pricing and specification against the named competitors.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://growthmarketreports.com/report/electric-aircraft-tractor-pushback-market" target="_blank" rel="noopener">Electric Aircraft Tractor Market 2026: Size, Share, Companies</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<div class="signal-card impact-watch">
+  <div class="signal-card-header" style="border-left:4px solid #0369a1;">
+    <span class="signal-badge"
+          style="background:#f0f9ff;color:#0c4a6e;border:1px solid #bae6fd;">
+      Watch
+    </span>
+    <h3 class="signal-headline">Global GSE market reports highlight APAC as a covered growth region</h3>
+  </div>
+  <div class="signal-body">
+    <div class="signal-section">
+      <div class="signal-section-label">Reading</div>
+      <div class="signal-section-text">Multiple 2026 global GSE market reports explicitly cover Australia, Indonesia, Japan, Taiwan and South Korea among their country-level analyses, alongside a separate airport ground handling market outlook for the US, Japan and Korea. Analyst attention on APAC GSE is intensifying.</div>
+    </div>
+    <div class="signal-section">
+      <div class="signal-section-label">Business impact</div>
+      <div class="signal-section-text">Increased analyst coverage typically precedes investor and buyer scrutiny, and gives competitors a common benchmarking framework. TLD should ensure its APAC market share and positioning are represented accurately.</div>
+    </div>
+    <div class="signal-section signal-action">
+      <div class="signal-section-label">Recommended action</div>
+      <div class="signal-section-text">Review the key reports for APAC sizing assumptions and correct any data that understates TLD's regional position.</div>
+    </div>
+    <div class="signal-source"><span class="source-label">Source</span><a href="https://www.researchandmarkets.com/reports/6288788/airport-ground-support-equipment-market-global" target="_blank" rel="noopener">Airport Ground Support Equipment Market Global Report 2026</a><span class="source-name"> — Tavily Search</span></div>
+  </div>
+</div>
+<details style="margin-top:12px;">
+  <summary style="font-size:12px;color:#94a3b8;cursor:pointer;
+                  padding:8px 4px;user-select:none;list-style:none;
+                  display:flex;align-items:center;gap:6px;">
+    <span style="font-size:10px;background:#f1f5f9;border:1px solid #e2e8f0;
+                 border-radius:20px;padding:2px 8px;color:#64748b;font-weight:600;
+                 letter-spacing:.04em;">
+      + 22 background items
+    </span>
+    <span style="color:#94a3b8;">— no action required, click to expand</span>
+  </summary>
+  <ul style="list-style:none;padding:12px 16px;margin-top:8px;
+             background:#f8fafc;border:1px solid #e2e8f0;
+             border-radius:8px;">
+    <li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">GSE Expo 2026 to headline airport ground handling solutions</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">FLYTECH positions as Thailand ground support equipment service provider</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Thai Airways sets 62 international destinations for Summer 2026</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Garuda Indonesia prepares 2.2 million seats for year-end travel</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Garuda Indonesia scales up Hajj operations for 2026 season</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Cathay Pacific flight grounded at Hong Kong over hot brake</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Cathay Pacific opens direct boarding lounge at New York JFK</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Narita Airport recruiting ground staff at up to JPY 350,000 monthly</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Chinese supplier lists self-propelled baggage belt loader on export platform</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Global GSE market forecast to 2033 published</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Airport ground and cargo handling services market report published for 2026</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Global GSE and MRO market analysis published for 2026</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Airport ground handling market outlook covers Japan and Korea to 2034</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Global GSE market report covers Australia, Indonesia, Japan, Taiwan, Korea</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Korean Air-Asiana brand integration completes December 2026</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Korean Air-Asiana merger creates fleet of roughly 230 aircraft</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Asiana aircraft rebranding completed ahead of full integration</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Korean Air and Asiana fleet comparison highlights integration scale</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Garuda Indonesia leases Lion Air aircraft in capacity arrangement</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Indonesia considers loosening Hajj flight monopoly as Pelita-Garuda merger advances</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Thai Airways pilot hiring requirements published for 2026</li><li style="font-size:13px;color:#64748b;padding:3px 0;line-height:1.5;">Thai Airways operates 66 routes from Bangkok for winter 2026/27</li>
+  </ul>
+</details>
+
+  
+
+  
+
+  
+
+  <div class="sources-panel">
+    <div class="sources-panel-label">Monitored sources</div>
+    <ul><li>Ground Handling International</li><li>Aviation Week MRO</li><li>Air Transport World</li><li>CAPA — Centre for Aviation</li><li>Nikkei Asia — Business</li><li>The Korea Herald — Business</li><li>VnExpress International</li><li>Bangkok Post — Business</li><li>The Jakarta Post — Business</li><li>Inquirer Business (Philippines)</li><li>Taipei Times — Business</li><li>South China Morning Post — Transport (HK)</li><li>Channel News Asia — Business</li><li>Australian Aviation</li><li>RNZ Pacific</li></ul>
+  </div>
+
+</div>
+
+<div class="page-footer">
+  GSE Intelligence Agent v3.7 · Powered by DeepSeek + Tavily · December 21, 2026
+</div>
+
+</div>
+</body>
+</html>
