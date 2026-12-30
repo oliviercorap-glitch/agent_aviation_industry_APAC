@@ -1,37 +1,27 @@
 ===SIGNAL_START===
 SIGNAL_ID: 1
-IMPACT: WATCH
-HEADLINE: Cathay cuts fuel surcharges 18% from 1 January, signalling softer fuel costs
-READING: Cathay Pacific will reduce fuel surcharges by 18% across all routes except Mainland China from 1 January, a second consecutive cut. Falling surcharges typically accompany lower jet fuel prices, which improve airline cash generation and support fleet utilisation and expansion decisions.
-BUSINESS_IMPACT: Improved Cathay margins and traffic growth at the Hong Kong hub are a leading indicator for GSE replacement and expansion cycles; Hong Kong is a high-value electrification market where TLD's electric tractor and GPU portfolio can be positioned. No direct volume commitment yet, but a healthier Cathay balance sheet supports capex release for ground equipment in 2027.
-ACTION: Have the Hong Kong account team request a Q1 2027 fleet and ground equipment capex outlook meeting with Cathay and its Hong Kong handlers (HAECO, Jardine) to time tender participation.
-SOURCE_URL: https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1
+IMPACT: INFO
+HEADLINE: Cathay Pacific diversion incidents carry no GSE demand signal
+READING: Two Cathay Pacific flights were diverted in recent days — a Sapporo-bound service to Taipei Taoyuan after a passenger fell ill, and a London-bound service to Chengdu over a technical issue requiring a replacement aircraft. Both are routine operational events with no procurement, tender, or fleet-planning implications for ground support equipment.
+BUSINESS_IMPACT: No direct commercial consequence for TLD. The only tangential relevance is that diversions generate short-notice ground handling activity at Taipei Taoyuan and Chengdu, but this is absorbed within existing handler capacity and does not trigger equipment purchasing.
+ACTION: No action required; retain as background context only.
+SOURCE_URL: https://www.scmp.com/news/hong-kong/transport/article/3379830/cathay-pacific-flight-sapporo-diverted-taipei-after-passenger-falls-ill
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 2
 IMPACT: INFO
-HEADLINE: Two Cathay technical incidents in a week highlight fleet reliability and ground handling scrutiny
-READING: A London-bound Cathay flight diverted to Chengdu over a technical issue and a New Delhi-bound flight was grounded at Hong Kong by a hot brake. While operational rather than procurement events, repeated technical and turnaround incidents increase regulatory and insurer scrutiny of ground handling and turnaround equipment at Hong Kong.
-BUSINESS_IMPACT: Heightened scrutiny of turnaround safety can accelerate handler investment in modern, sensor-equipped and electric GSE, and may tighten inspection requirements on brakes, towbars and ground power units. This is a marginal positive for premium, compliant equipment suppliers versus low-cost competitors.
-ACTION: Monitor HK CAD and Cathay maintenance bulletins for any resulting ground handling safety directives; no immediate commercial action required.
-SOURCE_URL: https://www.scmp.com/news/hong-kong/transport/article/3379458/cathay-pacific-london-bound-flight-diverted-chengdu-over-technical-issue
-===SIGNAL_END===
-
-===SIGNAL_START===
-SIGNAL_ID: 3
-IMPACT: WATCH
-HEADLINE: New Caledonia to trial drastic tariff cuts, opening Pacific import economics
-READING: New Caledonia is preparing a trial of substantial tariff reductions, a signal of trade liberalisation in a French Pacific territory with limited but real airport and ground handling activity. Lower import duties would reduce landed cost of imported GSE into a market currently served through French and Australian channels.
-BUSINESS_IMPACT: A tariff cut could improve TLD's price competitiveness against European and Chinese suppliers in New Caledonia and potentially set a precedent for other Pacific island markets. Volumes are small, so the opportunity is strategic positioning rather than near-term revenue.
-ACTION: Ask the Oceania regional team to model landed-cost scenarios for New Caledonia under the proposed tariff schedule and identify the local handler and airport authority contacts before the trial begins.
-SOURCE_URL: https://www.rnz.co.nz/news/pacific/3334964/new-caledonia-to-trial-drastic-tariff-cuts
+HEADLINE: Cathay Pacific topic feed inaccessible; no usable market intelligence
+READING: The Cathay Pacific topic page returned only a JavaScript/cookie interstitial with no retrievable content. No fleet orders, financial results, route announcements, or competitor mentions could be extracted.
+BUSINESS_IMPACT: None quantifiable. Cathay remains a significant Hong Kong hub operator and a relevant GSE account, but this source yielded no actionable data this cycle.
+ACTION: No action; re-monitor the Cathay Pacific topic feed and Hong Kong hub developments in the next cycle.
+SOURCE_URL: https://www.scmp.com/topics/cathay-pacific
 ===SIGNAL_END===
 
 ===SUMMARY_START===
-EXECUTIVE_SUMMARY: This week's APAC ex-China feed is thin and dominated by Cathay Pacific operational and pricing news, with no competitor moves from Guangtai, JBT, Textron or CIMC Tianda detected. Cathay's 18% fuel surcharge cut points to lower fuel costs and improving airline cash flow at the Hong Kong hub, a positive leading indicator for 2027 GSE capex and electrification demand. Two minor Cathay technical incidents raise ground handling safety scrutiny but carry no direct procurement signal. In Oceania, New Caledonia's proposed tariff cuts are a small but strategically useful signal of improving import economics in the Pacific. Recommended posture is to convert the Cathay signal into a Q1 2027 capex conversation in Hong Kong and to prepare a Pacific tariff impact model.
-WATCH_1: Cathay Pacific Q1 2027 capex and ground equipment tender signals, plus any Hong Kong handler contract renewals.
-WATCH_2: Any competitor activity from Guangtai, CIMC Tianda, JBT or Textron in Southeast Asia or Oceania tenders.
-WATCH_3: Final scope and timing of New Caledonia's tariff trial and whether other Pacific markets follow.
-MAIN_RISK: Continued absence of visible competitor intelligence in APAC ex-China means Chinese GSE manufacturers may be advancing quietly on price in Southeast Asia and Oceania without TLD detecting it in time to respond.
+EXECUTIVE_SUMMARY: This cycle produced three Cathay Pacific items, none of which carry GSE market relevance. Two are routine flight diversions (Taipei and Chengdu) with no procurement or fleet-planning implications, and the third is an inaccessible topic page. No GSE manufacturer or competitor — Guangtai, JBT, Textron, Oshkosh, CIMC Tianda, Alvest or TLD — was mentioned in any article. There is no commercial or industrial intelligence to act on from this batch. The APAC pipeline should be refreshed from sources with substantive coverage of airport capacity, airline fleet orders, handler consolidation and competitor tenders.
+WATCH_1: Cathay Pacific fleet and network announcements from Hong Kong hub, given its role as a major GSE account.
+WATCH_2: Hong Kong International Airport three-runway capacity ramp-up and associated ground handling equipment tenders.
+WATCH_3: Competitor tender activity in Hong Kong and Taiwan, particularly any Guangtai or CIMC Tianda regional contract awards.
+MAIN_RISK: No actionable risk identified this cycle; the principal exposure is blind-spot risk from relying on sources that returned no retrievable content.
 ===SUMMARY_END===
