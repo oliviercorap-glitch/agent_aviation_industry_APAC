@@ -1,27 +1,47 @@
 ===SIGNAL_START===
 SIGNAL_ID: 1
 IMPACT: INFO
-HEADLINE: Cathay Pacific diversion incidents carry no GSE demand signal
-READING: Two Cathay Pacific flights were diverted in recent days — a Sapporo-bound service to Taipei Taoyuan after a passenger fell ill, and a London-bound service to Chengdu over a technical issue requiring a replacement aircraft. Both are routine operational events with no procurement, tender, or fleet-planning implications for ground support equipment.
-BUSINESS_IMPACT: No direct commercial consequence for TLD. The only tangential relevance is that diversions generate short-notice ground handling activity at Taipei Taoyuan and Chengdu, but this is absorbed within existing handler capacity and does not trigger equipment purchasing.
-ACTION: No action required; retain as background context only.
-SOURCE_URL: https://www.scmp.com/news/hong-kong/transport/article/3379830/cathay-pacific-flight-sapporo-diverted-taipei-after-passenger-falls-ill
+HEADLINE: Taiwan equities close up as TSMC recovers; no GSE-specific signal
+READING: The article covers a single-day rebound in Taiwan's equity market driven by TSMC share recovery, with no airport, airline, or ground-handling content. It carries no direct or indirect GSE demand signal.
+BUSINESS_IMPACT: No commercial consequence for TLD. Taiwan remains a primary market, but this item provides no procurement, tender, or competitor intelligence.
+ACTION: No action required; continue monitoring Taiwan airport expansion and carrier fleet news for demand triggers.
+SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 2
 IMPACT: INFO
-HEADLINE: Cathay Pacific topic feed inaccessible; no usable market intelligence
-READING: The Cathay Pacific topic page returned only a JavaScript/cookie interstitial with no retrievable content. No fleet orders, financial results, route announcements, or competitor mentions could be extracted.
-BUSINESS_IMPACT: None quantifiable. Cathay remains a significant Hong Kong hub operator and a relevant GSE account, but this source yielded no actionable data this cycle.
-ACTION: No action; re-monitor the Cathay Pacific topic feed and Hong Kong hub developments in the next cycle.
+HEADLINE: Cathay Pacific topic page inaccessible; no extractable GSE signal
+READING: The source is a topic landing page for Cathay Pacific that returned no readable content due to a JavaScript/cookie gate. No fleet, financial, or ground-handling information could be extracted.
+BUSINESS_IMPACT: None quantifiable. Cathay remains a relevant Hong Kong-based carrier for TLD, but this item yields no actionable intelligence.
+ACTION: No action; re-source Cathay Pacific fleet and results announcements from primary investor relations channels.
 SOURCE_URL: https://www.scmp.com/topics/cathay-pacific
 ===SIGNAL_END===
 
+===SIGNAL_START===
+SIGNAL_ID: 3
+IMPACT: INFO
+HEADLINE: Cathay Sapporo flight diverts to Taipei; routine operational event
+READING: Cathay Pacific flight CX584 diverted to Taiwan Taoyuan International Airport after a passenger fell ill, landing safely at 12.32pm. This is a routine medical diversion with no fleet, procurement, or ground-handling contract implications.
+BUSINESS_IMPACT: No direct impact on TLD volumes or contracts. At most, it confirms continued high-frequency Cathay operations into Taipei, a marginal indicator of sustained widebody narrowbody turnaround activity at Taoyuan.
+ACTION: No action required.
+SOURCE_URL: https://www.scmp.com/news/hong-kong/transport/article/3379830/cathay-pacific-flight-sapporo-diverted-taipei-after-passenger-falls-ill
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 4
+IMPACT: WATCH
+HEADLINE: Cathay London flight diverts to Chengdu over technical issue
+READING: A Cathay Pacific London-bound flight diverted to Chengdu due to a technical issue, with all passengers and crew safe and a replacement aircraft dispatched. While the diversion occurred in Mainland China, the event signals Cathay's reliance on rapid aircraft replacement and ground support across its network, including Hong Kong and regional stations.
+BUSINESS_IMPACT: No immediate TLD commercial impact, but repeated technical diversions can accelerate Cathay's fleet renewal and maintenance cycles, indirectly shaping GSE demand for tow tractors, ground power, and servicing equipment at Hong Kong and outstations. Watch for any follow-on fleet or reliability announcements.
+ACTION: Monitor Cathay Pacific fleet reliability and renewal communications over the next quarter for GSE procurement implications at Hong Kong.
+SOURCE_URL: https://www.scmp.com/news/hong-kong/transport/article/3379458/cathay-pacific-london-bound-flight-diverts-chengdu-over-technical-issue
+===SIGNAL_END===
+
 ===SUMMARY_START===
-EXECUTIVE_SUMMARY: This cycle produced three Cathay Pacific items, none of which carry GSE market relevance. Two are routine flight diversions (Taipei and Chengdu) with no procurement or fleet-planning implications, and the third is an inaccessible topic page. No GSE manufacturer or competitor — Guangtai, JBT, Textron, Oshkosh, CIMC Tianda, Alvest or TLD — was mentioned in any article. There is no commercial or industrial intelligence to act on from this batch. The APAC pipeline should be refreshed from sources with substantive coverage of airport capacity, airline fleet orders, handler consolidation and competitor tenders.
-WATCH_1: Cathay Pacific fleet and network announcements from Hong Kong hub, given its role as a major GSE account.
-WATCH_2: Hong Kong International Airport three-runway capacity ramp-up and associated ground handling equipment tenders.
-WATCH_3: Competitor tender activity in Hong Kong and Taiwan, particularly any Guangtai or CIMC Tianda regional contract awards.
-MAIN_RISK: No actionable risk identified this cycle; the principal exposure is blind-spot risk from relying on sources that returned no retrievable content.
+EXECUTIVE_SUMMARY: This week's APAC (ex-Mainland China) feed produced no material GSE signals: one Taiwan equity market item and three Cathay Pacific operational or inaccessible items. No competitor activity (Guangtai, JBT, Textron, CIMC Tianda, Alvest) was mentioned in any article. The Cathay diversions are routine operational events with only indirect relevance to fleet renewal and ground support demand. TLD should treat this as a quiet news week and maintain standing monitoring of Taiwan and Hong Kong airport and carrier developments.
+WATCH_1: Cathay Pacific fleet renewal and reliability announcements following recent technical diversions.
+WATCH_2: Taiwan Taoyuan Airport capacity and ground-handling tender activity.
+WATCH_3: Any Guangtai or CIMC Tianda export contract news targeting APAC markets.
+MAIN_RISK: No acute risk identified this week; the principal exposure remains unmonitored competitor pricing or tender moves in APAC that this thin news flow would not surface.
 ===SUMMARY_END===
