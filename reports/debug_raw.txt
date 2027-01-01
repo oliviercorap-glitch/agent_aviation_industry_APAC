@@ -1,47 +1,466 @@
 ===SIGNAL_START===
 SIGNAL_ID: 1
-IMPACT: INFO
-HEADLINE: Taiwan equities close up as TSMC recovers; no GSE-specific signal
-READING: The article covers a single-day rebound in Taiwan's equity market driven by TSMC share recovery, with no airport, airline, or ground-handling content. It carries no direct or indirect GSE demand signal.
-BUSINESS_IMPACT: No commercial consequence for TLD. Taiwan remains a primary market, but this item provides no procurement, tender, or competitor intelligence.
-ACTION: No action required; continue monitoring Taiwan airport expansion and carrier fleet news for demand triggers.
-SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357
+IMPACT: CRITICAL
+HEADLINE: Guangtai signs 5-year framework contract with SATS Singapore
+READING: Weihai Guangtai signed a five-year framework agreement with SATS Singapore Hub covering supply, installation, testing and commissioning of airport ground support equipment, announced at the GHI Asia conference. The deal explicitly targets electrification and smart ground handling across SATS's regional network.
+BUSINESS_IMPACT: This locks TLD out of a multi-year, multi-airport framework with one of Asia's largest ground handlers, likely covering Singapore plus SATS-linked operations in India, Hong Kong and Indonesia. It sets a Chinese price benchmark for electric GSE in the region and creates a reference account Guangtai will leverage in every subsequent APAC tender.
+ACTION: Immediately map SATS's full APAC station footprint and contract expiry dates, and prepare a counter-proposal on TCO, service network and residual value for any SATS sites not yet committed under the framework.
+SOURCE_URL: https://www.sohu.com/a/1005295542_121613636
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 2
-IMPACT: INFO
-HEADLINE: Cathay Pacific topic page inaccessible; no extractable GSE signal
-READING: The source is a topic landing page for Cathay Pacific that returned no readable content due to a JavaScript/cookie gate. No fleet, financial, or ground-handling information could be extracted.
-BUSINESS_IMPACT: None quantifiable. Cathay remains a relevant Hong Kong-based carrier for TLD, but this item yields no actionable intelligence.
-ACTION: No action; re-source Cathay Pacific fleet and results announcements from primary investor relations channels.
-SOURCE_URL: https://www.scmp.com/topics/cathay-pacific
+IMPACT: CRITICAL
+HEADLINE: Guangtai reports rapid APAC order breakthroughs, overseas business advancing
+READING: Chinese financial media report Weihai Guangtai is achieving high-speed order growth in Asia-Pacific markets as part of a broader overseas expansion. This confirms the SATS win is part of a systematic regional push rather than an isolated contract.
+BUSINESS_IMPACT: Expect aggressive pricing and shortened delivery lead times on APAC tenders in the next 12-18 months, particularly in price-sensitive markets such as Indonesia, Vietnam, Philippines and Thailand. TLD's mid-market product lines face direct margin compression.
+ACTION: Commission a competitive teardown of Guangtai's APAC pricing and specification levels within two weeks, and define which TLD SKUs to defend on price versus differentiate on service and lifecycle value.
+SOURCE_URL: https://www.stcn.com/article/detail/3981183.html
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 3
-IMPACT: INFO
-HEADLINE: Cathay Sapporo flight diverts to Taipei; routine operational event
-READING: Cathay Pacific flight CX584 diverted to Taiwan Taoyuan International Airport after a passenger fell ill, landing safely at 12.32pm. This is a routine medical diversion with no fleet, procurement, or ground-handling contract implications.
-BUSINESS_IMPACT: No direct impact on TLD volumes or contracts. At most, it confirms continued high-frequency Cathay operations into Taipei, a marginal indicator of sustained widebody narrowbody turnaround activity at Taoyuan.
-ACTION: No action required.
-SOURCE_URL: https://www.scmp.com/news/hong-kong/transport/article/3379830/cathay-pacific-flight-sapporo-diverted-taipei-after-passenger-falls-ill
+IMPACT: IMPORTANT
+HEADLINE: CIMC-Tianda courts Australian market at AAA National Conference
+READING: Shenzhen CIMC-Tianda Airport Support actively promoted its brand at the Australian Airports Association National Conference and Expo 2026, signalling a formal push into Oceania. Tianda is also maintaining a visible trade-show and marketing cadence across the region.
+BUSINESS_IMPACT: Australia and New Zealand have historically been high-margin, specification-driven markets for Western GSE suppliers. A Chinese entrant with full-range product capability threatens TLD's pricing power at major Australian airport and handler accounts.
+ACTION: Brief the Oceania sales team this week on Tianda's product range and certification status, and identify which Australian accounts are most exposed to a low-cost tender challenge.
+SOURCE_URL: https://www.linkedin.com/posts/shenzhen-cimc-tianda-airport-support-ltd_aaanatcon26-cimctianda-rateaustralia-activity-7533837929321005056-z8Kq
 ===SIGNAL_END===
 
 ===SIGNAL_START===
 SIGNAL_ID: 4
 IMPACT: WATCH
-HEADLINE: Cathay London flight diverts to Chengdu over technical issue
-READING: A Cathay Pacific London-bound flight diverted to Chengdu due to a technical issue, with all passengers and crew safe and a replacement aircraft dispatched. While the diversion occurred in Mainland China, the event signals Cathay's reliance on rapid aircraft replacement and ground support across its network, including Hong Kong and regional stations.
-BUSINESS_IMPACT: No immediate TLD commercial impact, but repeated technical diversions can accelerate Cathay's fleet renewal and maintenance cycles, indirectly shaping GSE demand for tow tractors, ground power, and servicing equipment at Hong Kong and outstations. Watch for any follow-on fleet or reliability announcements.
-ACTION: Monitor Cathay Pacific fleet reliability and renewal communications over the next quarter for GSE procurement implications at Hong Kong.
+HEADLINE: Tianyi GSE uses APEC summit to push into Asia-Pacific
+READING: Jiangsu Tianyi Aviation Industry participated in the 2026 APEC Business Leaders Summit as the only private Chinese civil aviation high-end equipment manufacturer, explicitly framing the event as a platform to expand its Asia-Pacific territory. Tianyi's range covers catering trucks, ambulifts, cargo security and passenger stairs.
+BUSINESS_IMPACT: A second tier of Chinese GSE exporters is now building regional brand presence, intensifying competition in niche product categories such as ambulifts and catering trucks where TLD holds premium positions.
+ACTION: Add Tianyi to the competitor watch list with quarterly monitoring of its APAC contract announcements and distributor appointments.
+SOURCE_URL: https://www.tianyi-gse.com/as-the-only-private-enterprise-from-china-s-civil-aviation-high-end-equipment-manufacturing-sector-tianyi-gse-actively-participated-in-the-2026-apec-business-leaders-summit.html
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 5
+IMPACT: IMPORTANT
+HEADLINE: Korean Air completes Asiana absorption under single AOC
+READING: Korean Air has fully absorbed Asiana Airlines under a single air operator's certificate, operating around 230 aircraft and 28,100 employees serving 126 cities across 41 countries. All former Asiana flights now operate under the KE code.
+BUSINESS_IMPACT: Fleet and ground operations consolidation at Incheon and Gimpo will trigger a rationalisation of duplicated GSE fleets, creating both a disposal overhang of used equipment and a single, larger procurement decision-maker. TLD's Korean account strategy must now target one integrated buyer rather than two.
+ACTION: Request a meeting with Korean Air's ground operations procurement team within 30 days to position TLD for the post-merger fleet standardisation programme.
+SOURCE_URL: https://www.ch-aviation.com/news/175219-korean-air-absorbs-asiana-airlines-under-single-aoc
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 6
+IMPACT: IMPORTANT
+HEADLINE: South Korea GSE market to reach USD 745m by 2034
+READING: South Korea's GSE market was valued at USD 350.7 million in 2025 and is projected to reach USD 744.65 million by 2034, an 8.73% CAGR, driven by airport modernisation and turnaround efficiency programmes. The market is noted for early adoption of electric GSE.
+BUSINESS_IMPACT: Korea represents one of the highest-value APAC markets outside China, with a clear electrification skew that favours suppliers with proven electric product lines. The post-merger Korean Air consolidation plus Incheon expansion creates a concentrated, high-value procurement window.
+ACTION: Build a dedicated Korea electrification business case this quarter, prioritising electric tractors and belt loaders for Incheon and Gimpo.
+SOURCE_URL: https://www.imarcgroup.com/south-korea-ground-support-equipment-market
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 7
+IMPACT: IMPORTANT
+HEADLINE: Thai Airways targets 28 new aircraft in 2026 expansion
+READING: Thai Airways plans to grow its operating fleet from around 80 aircraft at end-2025 by adding 28 new aircraft in 2026, supporting network growth and a THB 200 billion revenue target. Suvarnabhumi remains the primary hub with 62 international destinations in the Summer 2026 schedule.
+BUSINESS_IMPACT: A 35% fleet increase at a single hub is a direct leading indicator for GSE procurement, particularly tractors, loaders and passenger steps, and will require ground handler capacity investment at Suvarnabhumi and Don Mueang. This is a quantifiable, near-term demand spike in a market where TLD has an established presence.
+ACTION: Quantify the GSE requirement implied by the 28-aircraft addition and approach Thai Airways and its Bangkok ground handlers with a fleet-planning proposal before the next budget cycle.
+SOURCE_URL: https://www.travelextra.ie/thai-airways-targets-28-new-aircraft-to-support-ambitious-network-growth
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 8
+IMPACT: WATCH
+HEADLINE: JAL and ANA begin shared GSE operations at Miyako Airport
+READING: JAL Group and ANA have moved from trial to full operation of shared ground support equipment at Miyako Airport, jointly using belt loaders, high-lift loaders and aircraft tractors. The trial ran from October with full operation from 17 November.
+BUSINESS_IMPACT: GSE pooling between rival airlines reduces total unit demand at regional Japanese airports and shifts procurement toward shared, standardised, high-utilisation equipment. This model could spread to other Japanese regional airports and favours suppliers with strong common-platform offerings.
+ACTION: Monitor whether the pooling model extends to other Japanese regional airports and prepare a shared-fleet product and leasing proposition for Japanese carriers.
+SOURCE_URL: https://miyakoshinpo.com/2025/12/11/%E5%AE%AE%E5%8F%A4%E7%A9%BA%E6%B8%AF%E3%81%A7%E5%8A%B9%E7%8E%87%E5%8C%96%E3%81%AE%E4%B8%80%E6%AD%A5%E3%80%80ana%E3%83%BBjal%E3%80%80%E5%9C%B0%E4%B8%8A%E6%A9%9F%E6%9D%90%E5%85%B1%E7%94%A8%E3%81%B8
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 9
+IMPACT: WATCH
+HEADLINE: JAL trials rice bran biodiesel for GSE at Yamagata Airport
+READING: JAL and partners have begun verification of rice bran oil-derived biodiesel fuel for airport ground support equipment at Yamagata Airport. This is a drop-in fuel pathway that extends the life of existing diesel GSE rather than forcing immediate electrification.
+BUSINESS_IMPACT: If biodiesel proves viable, Japanese operators may defer diesel-to-electric replacement, slowing the electrification procurement cycle in a key premium market. TLD should position dual-fuel and retrofit capability alongside its electric range.
+ACTION: Track the Yamagata trial results and assess whether a biodiesel-compatible or retrofit offering should be added to the Japan product roadmap.
+SOURCE_URL: https://press.jal.co.jp/en/items/uploads/436e252f100857c8b1a01c0eb6d464c1dc537df0.pdf
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 10
+IMPACT: WATCH
+HEADLINE: JAL deploys humanoid robots at Haneda to address 20% staff shortage
+READING: Japan Airlines is deploying humanoid robots at Tokyo Haneda to address a reported 20% ground staff shortage. Automation of ground handling tasks is moving from pilot to operational deployment in Japan's largest hub.
+BUSINESS_IMPACT: Labour scarcity is accelerating automation, which will reshape GSE specification toward autonomous and robot-compatible equipment. Suppliers without an automation roadmap risk being designed out of Haneda's next procurement cycle.
+ACTION: Establish a partnership or technology-scan workstream on autonomous GSE interfaces for the Japanese market within the next quarter.
+SOURCE_URL: https://www.airtraveler.club/news/jal-robots-tokyo-haneda-staff-shortage
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 11
+IMPACT: WATCH
+HEADLINE: Indonesia's Garuda and Lion Air explore aircraft leasing cooperation
+READING: Reports indicate Garuda Indonesia leased a Lion Air aircraft, prompting speculation about closer cooperation between Indonesia's two largest carriers. Both airlines have separately refuted claims of airfare surges above legal limits, indicating active regulatory scrutiny of the market.
+READING_NOTE: none
+BUSINESS_IMPACT: Any consolidation or capacity-sharing between Garuda and Lion Air would concentrate Indonesian GSE procurement and could reduce total fleet-driven equipment demand at Jakarta and secondary airports. Conversely, regulatory pressure on pricing may squeeze airline capex budgets.
+ACTION: Monitor Indonesian carrier consolidation signals and maintain relationships with both airlines' ground operations teams to avoid being locked out of a consolidated procurement.
+SOURCE_URL: https://www.instagram.com/p/DdEH0z7k9Jj?__d=1%252F%253Fhidemenu%253Dtrue
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 12
+IMPACT: WATCH
+HEADLINE: Soekarno-Hatta Terminal 3 tenders baggage handling system replacement
+READING: A tender has been announced for bypass carousel optimisation and replacement of conveyor baggage handling system devices at Terminal 3, Soekarno-Hatta Airport, including supervision consultancy services. This is a major Indonesian hub infrastructure investment.
+BUSINESS_IMPACT: Terminal 3 modernisation signals a broader Jakarta airport capex cycle that typically bundles GSE procurement with baggage system works. TLD should position for the associated apron equipment packages rather than the BHS scope itself.
+ACTION: Register interest with the Soekarno-Hatta terminal operator and identify the GSE packages likely to follow this BHS tender.
+SOURCE_URL: https://www.indonesiatenders.com/tender/announcement-of-tender-for-bypass-carousel-optimization-work-and-replacement-of-conveyor-baggage-han-91a236e.php
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 13
+IMPACT: WATCH
+HEADLINE: Indonesia GSE market report highlights leasing and bundled contract model
+READING: A market report describes the Indonesia GSE market as operating through equipment procurement, leasing, refurbishment, maintenance and bundled ground-handling contracts, with demand tied to aircraft turns, passenger processing and baggage movement.
+BUSINESS_IMPACT: The prevalence of bundled ground-handling contracts in Indonesia means GSE purchasing decisions are increasingly made by handlers rather than airlines, favouring suppliers with strong handler relationships and leasing structures. TLD's lessor model is well suited but underleveraged in this market.
+ACTION: Assess the Indonesia leasing pipeline and target the top three ground handlers with a bundled equipment-plus-maintenance offer.
+SOURCE_URL: https://www.kenresearch.com/indonesia-ground-support-equipment-market
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 14
+IMPACT: WATCH
+HEADLINE: Thailand airport tenders include ARFF suits and Khon Kaen apron systems
+READING: Open tender listings show Thailand's Northern and Southern Airports authorities procuring 84 and 90 aluminized ARFF proximity suits respectively, alongside a Khon Kaen Airport tender for convenience and safety systems and baggage-handling equipment.
+BUSINESS_IMPACT: Thai regional airport authorities are running active equipment procurement cycles, indicating budget availability at secondary airports beyond Bangkok. These smaller packages are often bundled with GSE and represent accessible entry points for TLD.
+ACTION: Screen the Khon Kaen and regional airport authority tender pipelines for GSE-adjacent packages and register as a qualified supplier.
+SOURCE_URL: https://airosignal.com/airport-tenders/ground-support-equipment
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 15
+IMPACT: WATCH
+HEADLINE: Japan has 30 open GSE and vehicle tenders over 12 months
+READING: A tender tracking service reports 30 open ground support equipment and vehicle tenders and notices across Japanese airports over the past 12 months, updated daily. This confirms a steady, recurring public procurement pipeline in Japan.
+BUSINESS_IMPACT: Japan's tender volume is high but fragmented, requiring local presence and Japanese-language bid capability to convert. Competitors with established Japanese distribution have a structural advantage that TLD must close.
+ACTION: Subscribe to the Japan GSE tender feed and appoint a Japanese-language bid resource to convert the pipeline.
+SOURCE_URL: https://airosignal.com/airport-tenders/ground-support-equipment/japan
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 16
+IMPACT: WATCH
+HEADLINE: US imposes 15% tariff on refined copper imports
+READING: The US administration announced a 15% tariff on imports of refined copper. Copper is a core input for GSE electrical systems, wiring harnesses and motors.
+BUSINESS_IMPACT: A copper tariff raises input costs for any GSE manufactured with US-sourced copper or components, and may distort global copper prices upward. TLD should review copper exposure in its bill of materials and hedging policy.
+ACTION: Instruct procurement to quantify copper content per product line and review hedging and supplier contracts within 30 days.
+SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2027/01/01/2003870410
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 17
+IMPACT: INFO
+HEADLINE: US raises tariff on Canadian autos to 35% from 25%
+READING: The US increased tariffs on Canadian automobiles from 25% to 35%. While not directly GSE-related, it signals continued tariff escalation in North American trade.
+BUSINESS_IMPACT: Escalating tariff regimes increase uncertainty for TLD's global supply chain and could affect component sourcing if North American suppliers are used. Indirect risk to cross-border equipment pricing.
+ACTION: No immediate action; include in quarterly trade-policy risk review.
+SOURCE_URL: https://e.vnexpress.net/news/business/economy/us-raises-tariff-on-canadian-autos-to-35-from-25-5162538.html
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 18
+IMPACT: INFO
+HEADLINE: Global electric GSE market valued at USD 6.66bn in 2025
+READING: A market report values the airport electric ground support equipment market at USD 6.66 billion in 2025, with coverage of Australia, Singapore and South Korea among key markets. The electric segment is growing at a double-digit CAGR.
+BUSINESS_IMPACT: Confirms electrification as the dominant structural growth driver in APAC GSE, validating investment in electric product lines and charging infrastructure partnerships.
+ACTION: Use this data point to support the electric product roadmap business case in the next board review.
+SOURCE_URL: https://www.linkedin.com/pulse/airport-electric-ground-support-equipment-market-applications-a6bye
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 19
+IMPACT: INFO
+HEADLINE: Global GSE market report covers Australia, Indonesia, Japan, Taiwan, South Korea
+READING: A global airport ground support equipment market report for 2026 covers Australia, Indonesia, Japan, Taiwan and South Korea among its country chapters. This confirms APAC markets are material enough to warrant dedicated coverage in global market sizing.
+BUSINESS_IMPACT: Useful for benchmarking TLD's regional market share and prioritising country investment.
+ACTION: No immediate action; reference in annual market planning.
+SOURCE_URL: https://www.researchandmarkets.com/reports/6288788/airport-ground-support-equipment-market-global
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 20
+IMPACT: INFO
+HEADLINE: FLYTECH positions as Thailand ground support equipment service provider
+READING: FLYTECH, a Thai ground support equipment company, showcases maintenance capabilities including COBUS airport bus full-system maintenance at Don Mueang Airport and GPU cylinder services. It operates as a local service and maintenance player in Thailand.
+BUSINESS_IMPACT: Local service providers like FLYTECH can act as either channel partners or aftermarket competitors for TLD in Thailand. Their COBUS maintenance capability suggests access to airport bus fleets where TLD may compete.
+ACTION: Evaluate FLYTECH as a potential Thai service partner for TLD's aftermarket network.
+SOURCE_URL: https://www.flytech.co.th
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 21
+IMPACT: INFO
+HEADLINE: GSE Expo 2026 highlights airport ground handling solutions
+READING: GSE Expo 2026 is showcasing airport ground handling solutions, confirming the trade show calendar for the sector. Trade events remain a key venue for competitor launches and customer engagement.
+BUSINESS_IMPACT: GSE Expo is a critical venue for TLD to counter Chinese competitor messaging and launch products to APAC buyers.
+ACTION: Confirm TLD's presence and product showcase plan for GSE Expo 2026.
+SOURCE_URL: https://www.intralogisticsmag.com/news/112586-airport-ground-handling-solutions-headline-gse-expo-2026
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 22
+IMPACT: INFO
+HEADLINE: Korean Air launches free Starlink Wi-Fi on widebody flights
+READING: Korean Air launched free Starlink Wi-Fi on select widebody aircraft including A350-900s and 777-300ERs. This is a passenger experience investment rather than a GSE signal.
+BUSINESS_IMPACT: No direct GSE impact; reflects Korean Air's post-merger investment capacity.
+ACTION: No action required.
+SOURCE_URL: https://streamlinefeed.co.ke/news/korean-air-launches-free-starlink-wifi-on-select-widebody-flights
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 23
+IMPACT: INFO
+HEADLINE: Garuda Indonesia prepares 2.2 million seats for year-end travel
+READING: Garuda Indonesia is preparing 2.2 million seats for year-end holiday travel, indicating strong seasonal demand. Higher utilisation drives GSE wear and turnaround pressure.
+BUSINESS_IMPACT: Seasonal peaks accelerate GSE wear and maintenance demand, supporting aftermarket and leasing opportunities in Indonesia.
+ACTION: No immediate action; note for Indonesia aftermarket planning.
+SOURCE_URL: https://jakartaglobe.id/business/lion-air-and-garuda-indonesia-refute-claims-of-airfare-surge-above-legal-limit
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 24
+IMPACT: INFO
+HEADLINE: Garuda Indonesia manages major Hajj flying operation
+READING: Garuda Indonesia is running a major seasonal Hajj operation, moving large passenger volumes in a compressed window. Seasonal surge operations increase ground handling intensity at Indonesian airports.
+BUSINESS_IMPACT: Hajj operations create temporary GSE capacity needs, potentially supporting short-term leasing demand in Indonesia.
+ACTION: No immediate action; consider seasonal leasing offer for Indonesian carriers.
+SOURCE_URL: https://www.airportspotting.com/how-garuda-indonesia-is-tackling-this-years-hajj-flying
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 25
+IMPACT: INFO
+HEADLINE: Taiwan shares rise as TSMC recovers losses
+READING: Taiwan equities closed higher as TSMC recouped losses. This is a financial market signal with no direct GSE relevance.
+BUSINESS_IMPACT: No direct impact on TLD's GSE business.
+ACTION: No action required.
+SOURCE_URL: https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 26
+IMPACT: INFO
+HEADLINE: Cathay Pacific flight diversions highlight operational disruption
+READING: Cathay Pacific had two recent flight diversions, one to Taipei due to a passenger illness and one to Chengdu due to a technical issue. These are routine operational events.
+BUSINESS_IMPACT: No direct GSE impact; minor operational disruption for Cathay.
+ACTION: No action required.
+SOURCE_URL: https://www.scmp.com/news/hong-kong/transport/article/3379830/cathay-pacific-flight-sapporo-diverted-taipei-after-passenger-falls-ill
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 27
+IMPACT: INFO
+HEADLINE: Cathay Pacific London-bound flight diverts to Chengdu over technical issue
+READING: A Cathay Pacific London-bound flight diverted to Chengdu due to a technical issue, with a replacement aircraft dispatched. Routine operational event.
+BUSINESS_IMPACT: No direct GSE impact.
+ACTION: No action required.
 SOURCE_URL: https://www.scmp.com/news/hong-kong/transport/article/3379458/cathay-pacific-london-bound-flight-diverts-chengdu-over-technical-issue
 ===SIGNAL_END===
 
-===SUMMARY_START===
-EXECUTIVE_SUMMARY: This week's APAC (ex-Mainland China) feed produced no material GSE signals: one Taiwan equity market item and three Cathay Pacific operational or inaccessible items. No competitor activity (Guangtai, JBT, Textron, CIMC Tianda, Alvest) was mentioned in any article. The Cathay diversions are routine operational events with only indirect relevance to fleet renewal and ground support demand. TLD should treat this as a quiet news week and maintain standing monitoring of Taiwan and Hong Kong airport and carrier developments.
-WATCH_1: Cathay Pacific fleet renewal and reliability announcements following recent technical diversions.
-WATCH_2: Taiwan Taoyuan Airport capacity and ground-handling tender activity.
-WATCH_3: Any Guangtai or CIMC Tianda export contract news targeting APAC markets.
-MAIN_RISK: No acute risk identified this week; the principal exposure remains unmonitored competitor pricing or tender moves in APAC that this thin news flow would not surface.
-===SUMMARY_END===
+===SIGNAL_START===
+SIGNAL_ID: 28
+IMPACT: INFO
+HEADLINE: Garuda Indonesia plans fleet doubling
+READING: Historical reporting indicates Garuda Indonesia planned to double its fleet, reflecting long-term fleet growth ambitions. The article is dated and should be treated as background context.
+BUSINESS_IMPACT: Long-term fleet growth at Garuda supports future GSE demand in Indonesia, but the signal is dated and should not drive near-term decisions.
+ACTION: No immediate action; use as background for Indonesia market sizing.
+SOURCE_URL: https://finance.yahoo.com/news/garuda-indonesia-plans-double-fleet-120814210.html
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 29
+IMPACT: INFO
+HEADLINE: Garuda outlines modest fleet growth for next half decade
+READING: Garuda Indonesia aims to have 96 aircraft operating under its main brand by the end of the planning period, indicating modest rather than aggressive fleet growth. This tempers expectations for Indonesian GSE demand growth.
+BUSINESS_IMPACT: Modest Garuda fleet growth suggests Indonesian GSE demand will be driven more by replacement and electrification than by fleet expansion.
+ACTION: No immediate action; adjust Indonesia demand forecasts accordingly.
+SOURCE_URL: https://www.flightglobal.com/fleets/2022/09/garuda-outlines-modest-fleet-growth-for-next-half-decade
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 30
+IMPACT: INFO
+HEADLINE: Thai Airways targets THB 200 billion revenue in 2026
+READING: Thai Airways is targeting THB 200 billion in revenue for 2026, roughly 5% growth, with Suvarnabhumi as its primary hub and a return to Amsterdam from July 2026. Strong financial performance supports capex capacity for fleet and ground equipment investment.
+BUSINESS_IMPACT: A financially strengthening Thai Airways is more likely to fund GSE renewal and expansion, supporting TLD's Thailand pipeline.
+ACTION: No immediate action; factor into Thailand account planning.
+SOURCE_URL: https://aviationoutlook.substack.com/p/thai-airways-fleet-strategy-route-network-company-analysis-report
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 31
+IMPACT: INFO
+HEADLINE: Korean Air fleet stands at 166 aircraft as of September 2026
+READING: Korean Air reported 166 aircraft at 30 September 2026, including 143 passenger aircraft and 23 freighters, with a diverse fleet of 777s, 787s, A330s, 737s and A321neos. Fleet diversity drives GSE specification complexity.
+BUSINESS_IMPACT: A large, diverse fleet at a single consolidated carrier supports sustained GSE demand across multiple equipment categories.
+ACTION: No immediate action; use for Korean Air account sizing.
+SOURCE_URL: https://www.reservationhub.net/airlines/korean-air
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 32
+IMPACT: INFO
+HEADLINE: Asiana Airlines ceases to exist as distinct legal entity
+READING: Asiana Airlines will cease to exist as a distinct legal entity following the Korean Air merger, with the full absorption scheduled for December 17, 2026. This confirms the consolidation timeline.
+BUSINESS_IMPACT: Confirms the Korean Air/Asiana procurement consolidation timeline, reinforcing the need to engage the single post-merger buyer.
+ACTION: No immediate action beyond the Korean Air engagement recommended in Signal 5.
+SOURCE_URL: https://legalclarity.org/who-owns-asiana-airlines-after-the-korean-air-merger
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 33
+IMPACT: INFO
+HEADLINE: Asiana Airlines aircraft ownership details
+READING: Asiana Airlines aircraft ownership details confirm the removal of Asiana branding and the transition to Korean Air. Background context on the merger.
+BUSINESS_IMPACT: No direct GSE impact beyond confirming merger completion.
+ACTION: No action required.
+SOURCE_URL: https://en.namu.wiki/w/%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5/%EB%B3%B4%EC%9C%A0%20%EA%B8%B0%EC%A2%85
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 34
+IMPACT: INFO
+HEADLINE: Airport ground handling market analysis covers US, Japan, Korea, Europe
+READING: A market analysis covers airport ground handling across the US, Japan, Korea and Europe with a 2026-2034 outlook. Background market sizing context.
+BUSINESS_IMPACT: Useful for benchmarking but no immediate commercial implication.
+ACTION: No action required.
+SOURCE_URL: https://www.linkedin.com/pulse/airport-ground-handling-market-us-japan-korea-europe-9h3hf
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 35
+IMPACT: INFO
+HEADLINE: Global GSE market trends report cites 5.8% CAGR
+READING: A market trends report covers aviation GSE across the US, Japan, South Korea, UK and Germany with a 5.8% CAGR for 2026-2033. South Korea is noted for government-led airport infrastructure upgrades and early electric adoption.
+BUSINESS_IMPACT: Confirms mid-single-digit market growth with Korea as an electrification leader, supporting TLD's Korea prioritisation.
+ACTION: No immediate action; reference in market planning.
+SOURCE_URL: https://www.linkedin.com/pulse/trending-report-aviation-ground-support-equipment-xkabf
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 36
+IMPACT: INFO
+HEADLINE: Chinese GSE manufacturer lists self-propelled baggage belt loader on export platform
+READING: LTMG, a Chinese construction machine manufacturer, is listing a self-propelled baggage belt loader on Made-in-China.com, indicating low-cost Chinese GSE exporters are actively marketing to international buyers. This adds to the tier of price competitors in APAC.
+BUSINESS_IMPACT: Low-cost Chinese belt loader listings pressure pricing in price-sensitive APAC markets and can undercut TLD's entry-level product lines.
+ACTION: Monitor LTMG and similar low-cost exporters for APAC tender participation.
+SOURCE_URL: https://ltmamachine.en.made-in-china.com/product/dnNRBbIvGqWw/China-Aviation-Airport-Ground-Support-Equipment-Self-Propelled-Baggage-Belt-Loader.html
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 37
+IMPACT: INFO
+HEADLINE: CIMC-Tianda publishes corporate document on airport support business
+READING: CIMC-Tianda has published a corporate PDF document on its airport support business. Background corporate information on a key competitor.
+BUSINESS_IMPACT: Useful for competitor intelligence but no immediate commercial implication.
+ACTION: No action required; add to competitor file.
+SOURCE_URL: https://www.cimc-tianda.com/uploadfiles/2026/02/20260209161621833.pdf
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 38
+IMPACT: INFO
+HEADLINE: CIMC-Tianda promotes presence at PTE 2026
+READING: CIMC-Tianda promoted its participation in PTE 2026, continuing its trade show marketing cadence in the airport sector. Background competitor activity.
+BUSINESS_IMPACT: Confirms Tianda's sustained marketing investment in international airport events.
+ACTION: No action required; note for competitor monitoring.
+SOURCE_URL: https://www.linkedin.com/posts/shenzhen-cimc-tianda-airport-support-ltd_pte2026-activity-7435564667202183168-m_pN
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 39
+IMPACT: INFO
+HEADLINE: Tianyi GSE attends APEC Business Leaders Summit welcome reception
+READING: Tianyi GSE was invited to the welcome reception of the 2026 APEC Business Leaders Summit, reinforcing its regional networking push. Background competitor activity.
+BUSINESS_IMPACT: Confirms Tianyi's APAC expansion intent, already captured in Signal 4.
+ACTION: No action required beyond existing Tianyi monitoring.
+SOURCE_URL: https://www.tianyi-gse.com/tianyi-co-ltd-has-been-invited-to-attend-the-welcome-reception-of-the-2026-apec-business-leaders-summit.html
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 40
+IMPACT: INFO
+HEADLINE: Tianyi GSE company news page lists product range
+READING: Tianyi GSE's company news page lists its product range including aircraft catering trucks, ambulifts, cargo security transport, cleaning and lavatory trucks, and passenger boarding stairs. Background competitor product information.
+BUSINESS_IMPACT: Confirms Tianyi's product breadth in niche categories where TLD competes.
+ACTION: No action required; add to competitor product file.
+SOURCE_URL: https://www.tianyi-gse.com/company-news.html
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 41
+IMPACT: INFO
+HEADLINE: CIMC-Tianda company profile on Baidu wiki
+READING: Baidu wiki provides a company profile of Shenzhen CIMC Tianda Airport Support covering its history, products and market position. Background competitor information.
+BUSINESS_IMPACT: Useful for competitor intelligence but no immediate commercial implication.
+ACTION: No action required; add to competitor file.
+SOURCE_URL: https://baike.baidu.com/en/item/Shenzhen%20CIMC%20Tianda%20Airport%20Support%20Co.,%20Ltd./89886
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 42
+IMPACT: INFO
+HEADLINE: CIMC-Tianda PitchBook company profile
+READING: PitchBook lists a company profile for Shenzhen CIMC-Tianda Airport Support with valuation and investor information. Background competitor financial information.
+BUSINESS_IMPACT: Useful for competitor financial benchmarking but no immediate commercial implication.
+ACTION: No action required; add to competitor file.
+SOURCE_URL: https://pitchbook.com/profiles/company/161360-56
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 43
+IMPACT: INFO
+HEADLINE: Tianyi GSE Aeroexpo manufacturer listing
+READING: Jiangsu Tianyi Aviation Industry has a manufacturer listing on Aeroexpo. Background competitor information.
+BUSINESS_IMPACT: No immediate commercial implication.
+ACTION: No action required.
+SOURCE_URL: https://www.aeroexpo.online/soc/jiangsu-tianyi-aviation-industry-co-ltd-168761.html
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 44
+IMPACT: INFO
+HEADLINE: China GSE manufacturer market overview
+READING: A market research page provides an overview of GSE product manufacturers in China for 2026. Background market context.
+BUSINESS_IMPACT: Useful for competitor landscape mapping but no immediate commercial implication.
+ACTION: No action required.
+SOURCE_URL: https://www.6wresearch.com/market-takeaways-view/who-is-the-manufacturer-of-gse-products-in-china
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 45
+IMPACT: INFO
+HEADLINE: Global aircraft GSE and MRO market report 2026
+READING: A market research report covers the aircraft ground support equipment and MRO market for 2026 with size, share and forecast data. Background market sizing context.
+BUSINESS_IMPACT: Useful for market planning but no immediate commercial implication.
+ACTION: No action required.
+SOURCE_URL: https://www.cognitivemarketresearch.com/aircraft-ground-support-equipment--gse--and-mro-market-report
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 46
+IMPACT: INFO
+HEADLINE: CPV 48130000 tenders include charging services for red side processes
+READING: A CPV 48130000 tender listing includes a prior information notice for electrical equipment and apparatus covering charging services for red side processes, including normal and quick chargers. This signals airport charging infrastructure procurement activity.
+BUSINESS_IMPACT: Charging infrastructure tenders are a leading indicator for electric GSE adoption and create opportunities for bundled equipment-plus-charging offers.
+ACTION: Monitor CPV 48130000 tender listings for APAC-relevant charging infrastructure packages.
+SOURCE_URL: https://www.tenderdetail.com/cpv-tenders/48130000-aviation-ground-support-and-test-software-package
+===SIGNAL_END===
+
+===SIGNAL_START===
+SIGNAL_ID: 47
+IMPACT: INFO
+HEADLINE: Khon Kaen Airport tenders apron convenience and safety systems
+READING:
